@@ -1,0 +1,30 @@
+name: final_taskscale_h3_10sat_7000task_res2_ring0_step300_refine60
+
+inputs:
+  constellation: data/benchmark/EAGI/constellation_10.json
+  taskset: data/benchmark/EAGI/taskset_7000_realistic.json
+
+run:
+  algorithms:
+    - eagi_coverage_greedy
+  output: outputs/experiments
+  horizon_s: 86400
+  scan_step_s: 300
+
+attitude:
+  max_off_nadir_deg: 30.0
+  max_slew_rate_deg_s: 1.0
+  settling_time_s: 0.0
+  initial_slew_from_nadir: false
+
+fulfillments:
+  max_per_pair: 3
+  limit_per_pair: false
+
+eagi:
+  backend: h3
+  h3_resolution: 2
+  h3_coverage_ring_extra: 0
+  task_neighbor_radius: 0
+  candidate_refinement_step_s: 60
+  candidate_refinement_window_s: 150

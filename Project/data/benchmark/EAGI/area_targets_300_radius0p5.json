@@ -1,0 +1,4502 @@
+[
+  {
+    "id": 0,
+    "source_task_id": 0,
+    "center_coordinate": [
+      30.04299818,
+      117.24298209
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 20002,
+    "due_time": 23602,
+    "duration": 90,
+    "sensor_type": 1,
+    "memory_required": 22.76,
+    "priority": 4.0
+  },
+  {
+    "id": 1,
+    "source_task_id": 1,
+    "center_coordinate": [
+      26.83100277,
+      78.6421301
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 21287,
+    "due_time": 32218,
+    "duration": 127,
+    "sensor_type": 1,
+    "memory_required": 28.364,
+    "priority": 5.0
+  },
+  {
+    "id": 2,
+    "source_task_id": 2,
+    "center_coordinate": [
+      50.89321724,
+      -169.36579889
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 0,
+    "due_time": 11062,
+    "duration": 164,
+    "sensor_type": 1,
+    "memory_required": 55.308,
+    "priority": 3.0
+  },
+  {
+    "id": 3,
+    "source_task_id": 3,
+    "center_coordinate": [
+      8.81201873,
+      87.60480391
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 13525,
+    "due_time": 24718,
+    "duration": 201,
+    "sensor_type": 1,
+    "memory_required": 22.721,
+    "priority": 8.0
+  },
+  {
+    "id": 4,
+    "source_task_id": 4,
+    "center_coordinate": [
+      39.70993852,
+      107.82590423
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 29073,
+    "due_time": 40397,
+    "duration": 238,
+    "sensor_type": 1,
+    "memory_required": 73.639,
+    "priority": 7.0
+  },
+  {
+    "id": 5,
+    "source_task_id": 5,
+    "center_coordinate": [
+      10.01860481,
+      -47.11180943
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 0,
+    "due_time": 18655,
+    "duration": 124,
+    "sensor_type": 1,
+    "memory_required": 49.791,
+    "priority": 1.0
+  },
+  {
+    "id": 6,
+    "source_task_id": 6,
+    "center_coordinate": [
+      30.4068138,
+      78.64869735
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 8418,
+    "due_time": 12804,
+    "duration": 161,
+    "sensor_type": 1,
+    "memory_required": 41.715,
+    "priority": 7.0
+  },
+  {
+    "id": 7,
+    "source_task_id": 7,
+    "center_coordinate": [
+      60.92539401,
+      -161.72616351
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 1235,
+    "due_time": 12952,
+    "duration": 198,
+    "sensor_type": 1,
+    "memory_required": 40.876,
+    "priority": 9.0
+  },
+  {
+    "id": 8,
+    "source_task_id": 8,
+    "center_coordinate": [
+      47.61580573,
+      90.00022793
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 30757,
+    "due_time": 42605,
+    "duration": 235,
+    "sensor_type": 1,
+    "memory_required": 37.1,
+    "priority": 6.0
+  },
+  {
+    "id": 9,
+    "source_task_id": 9,
+    "center_coordinate": [
+      28.57531246,
+      108.97748985
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 11772,
+    "due_time": 23751,
+    "duration": 121,
+    "sensor_type": 1,
+    "memory_required": 61.893,
+    "priority": 8.0
+  },
+  {
+    "id": 10,
+    "source_task_id": 10,
+    "center_coordinate": [
+      39.52075105,
+      37.30476158
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 8971,
+    "due_time": 21081,
+    "duration": 158,
+    "sensor_type": 1,
+    "memory_required": 56.759,
+    "priority": 6.0
+  },
+  {
+    "id": 11,
+    "source_task_id": 11,
+    "center_coordinate": [
+      24.71902235,
+      110.11670849
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 38963,
+    "due_time": 58404,
+    "duration": 195,
+    "sensor_type": 1,
+    "memory_required": 31.255,
+    "priority": 5.0
+  },
+  {
+    "id": 12,
+    "source_task_id": 12,
+    "center_coordinate": [
+      36.40502667,
+      112.7148185
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 18513,
+    "due_time": 23685,
+    "duration": 232,
+    "sensor_type": 1,
+    "memory_required": 31.051,
+    "priority": 5.0
+  },
+  {
+    "id": 13,
+    "source_task_id": 13,
+    "center_coordinate": [
+      15.67579076,
+      158.60440765
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 13206,
+    "due_time": 25709,
+    "duration": 118,
+    "sensor_type": 1,
+    "memory_required": 21.322,
+    "priority": 4.0
+  },
+  {
+    "id": 14,
+    "source_task_id": 14,
+    "center_coordinate": [
+      47.71160136,
+      115.90583386
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 16077,
+    "due_time": 28711,
+    "duration": 155,
+    "sensor_type": 1,
+    "memory_required": 32.38,
+    "priority": 10.0
+  },
+  {
+    "id": 15,
+    "source_task_id": 15,
+    "center_coordinate": [
+      43.48682461,
+      120.23060303
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 43664,
+    "due_time": 56429,
+    "duration": 192,
+    "sensor_type": 1,
+    "memory_required": 19.57,
+    "priority": 4.0
+  },
+  {
+    "id": 16,
+    "source_task_id": 16,
+    "center_coordinate": [
+      9.10338482,
+      105.6399708
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 20833,
+    "due_time": 33729,
+    "duration": 229,
+    "sensor_type": 1,
+    "memory_required": 63.414,
+    "priority": 4.0
+  },
+  {
+    "id": 17,
+    "source_task_id": 17,
+    "center_coordinate": [
+      32.42408836,
+      86.60294803
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 13315,
+    "due_time": 19142,
+    "duration": 115,
+    "sensor_type": 1,
+    "memory_required": 49.146,
+    "priority": 3.0
+  },
+  {
+    "id": 18,
+    "source_task_id": 18,
+    "center_coordinate": [
+      28.12604336,
+      -149.88486889
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 31484,
+    "due_time": 37442,
+    "duration": 152,
+    "sensor_type": 1,
+    "memory_required": 77.339,
+    "priority": 5.0
+  },
+  {
+    "id": 19,
+    "source_task_id": 19,
+    "center_coordinate": [
+      52.18565853,
+      118.84848829
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 16842,
+    "due_time": 30131,
+    "duration": 189,
+    "sensor_type": 1,
+    "memory_required": 38.061,
+    "priority": 10.0
+  },
+  {
+    "id": 20,
+    "source_task_id": 20,
+    "center_coordinate": [
+      24.31983424,
+      97.52355928
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 25876,
+    "due_time": 39296,
+    "duration": 226,
+    "sensor_type": 1,
+    "memory_required": 58.492,
+    "priority": 1.0
+  },
+  {
+    "id": 21,
+    "source_task_id": 21,
+    "center_coordinate": [
+      -31.48954192,
+      5.36015891
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 26594,
+    "due_time": 40145,
+    "duration": 112,
+    "sensor_type": 1,
+    "memory_required": 32.817,
+    "priority": 5.0
+  },
+  {
+    "id": 22,
+    "source_task_id": 22,
+    "center_coordinate": [
+      36.87923256,
+      82.38178922
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 21749,
+    "due_time": 42631,
+    "duration": 149,
+    "sensor_type": 1,
+    "memory_required": 78.671,
+    "priority": 6.0
+  },
+  {
+    "id": 23,
+    "source_task_id": 23,
+    "center_coordinate": [
+      6.28080751,
+      89.00171075
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 19621,
+    "due_time": 26234,
+    "duration": 186,
+    "sensor_type": 1,
+    "memory_required": 32.298,
+    "priority": 4.0
+  },
+  {
+    "id": 24,
+    "source_task_id": 24,
+    "center_coordinate": [
+      31.74658246,
+      121.26907062
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 36033,
+    "due_time": 42777,
+    "duration": 223,
+    "sensor_type": 1,
+    "memory_required": 50.609,
+    "priority": 9.0
+  },
+  {
+    "id": 25,
+    "source_task_id": 25,
+    "center_coordinate": [
+      28.51559275,
+      87.77803343
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 20510,
+    "due_time": 34585,
+    "duration": 109,
+    "sensor_type": 1,
+    "memory_required": 43.171,
+    "priority": 3.0
+  },
+  {
+    "id": 26,
+    "source_task_id": 26,
+    "center_coordinate": [
+      -53.16476369,
+      -162.04860838
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 37437,
+    "due_time": 51643,
+    "duration": 146,
+    "sensor_type": 1,
+    "memory_required": 21.156,
+    "priority": 3.0
+  },
+  {
+    "id": 27,
+    "source_task_id": 27,
+    "center_coordinate": [
+      28.73656013,
+      119.60436196
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 36464,
+    "due_time": 50801,
+    "duration": 183,
+    "sensor_type": 1,
+    "memory_required": 28.978,
+    "priority": 6.0
+  },
+  {
+    "id": 28,
+    "source_task_id": 28,
+    "center_coordinate": [
+      42.03030421,
+      128.93151795
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 15685,
+    "due_time": 33752,
+    "duration": 220,
+    "sensor_type": 1,
+    "memory_required": 29.248,
+    "priority": 1.0
+  },
+  {
+    "id": 29,
+    "source_task_id": 29,
+    "center_coordinate": [
+      -57.96033729,
+      173.87378052
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 55495,
+    "due_time": 59293,
+    "duration": 106,
+    "sensor_type": 1,
+    "memory_required": 41.094,
+    "priority": 7.0
+  },
+  {
+    "id": 30,
+    "source_task_id": 30,
+    "center_coordinate": [
+      35.99357811,
+      82.46213817
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 51982,
+    "due_time": 55911,
+    "duration": 143,
+    "sensor_type": 1,
+    "memory_required": 29.781,
+    "priority": 5.0
+  },
+  {
+    "id": 31,
+    "source_task_id": 31,
+    "center_coordinate": [
+      43.95895251,
+      76.47184278
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 46174,
+    "due_time": 57434,
+    "duration": 180,
+    "sensor_type": 1,
+    "memory_required": 42.486,
+    "priority": 4.0
+  },
+  {
+    "id": 32,
+    "source_task_id": 32,
+    "center_coordinate": [
+      -26.72446079,
+      -148.81212661
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 63457,
+    "due_time": 74848,
+    "duration": 217,
+    "sensor_type": 1,
+    "memory_required": 36.6,
+    "priority": 7.0
+  },
+  {
+    "id": 33,
+    "source_task_id": 33,
+    "center_coordinate": [
+      40.88912659,
+      113.83496182
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 39668,
+    "due_time": 51190,
+    "duration": 103,
+    "sensor_type": 1,
+    "memory_required": 56.253,
+    "priority": 4.0
+  },
+  {
+    "id": 34,
+    "source_task_id": 34,
+    "center_coordinate": [
+      -45.7850921,
+      100.95088321
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 49931,
+    "due_time": 68784,
+    "duration": 140,
+    "sensor_type": 1,
+    "memory_required": 57.678,
+    "priority": 3.0
+  },
+  {
+    "id": 35,
+    "source_task_id": 35,
+    "center_coordinate": [
+      8.74875299,
+      127.04832181
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 50844,
+    "due_time": 55428,
+    "duration": 177,
+    "sensor_type": 1,
+    "memory_required": 33.547,
+    "priority": 5.0
+  },
+  {
+    "id": 36,
+    "source_task_id": 36,
+    "center_coordinate": [
+      26.02386011,
+      124.90182755
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 42846,
+    "due_time": 47561,
+    "duration": 214,
+    "sensor_type": 1,
+    "memory_required": 58.688,
+    "priority": 5.0
+  },
+  {
+    "id": 37,
+    "source_task_id": 37,
+    "center_coordinate": [
+      0.03610457,
+      -35.86085803
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 64448,
+    "due_time": 76494,
+    "duration": 100,
+    "sensor_type": 1,
+    "memory_required": 16.351,
+    "priority": 10.0
+  },
+  {
+    "id": 38,
+    "source_task_id": 38,
+    "center_coordinate": [
+      42.85602579,
+      83.65516474
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 48559,
+    "due_time": 60736,
+    "duration": 137,
+    "sensor_type": 1,
+    "memory_required": 32.996,
+    "priority": 5.0
+  },
+  {
+    "id": 39,
+    "source_task_id": 39,
+    "center_coordinate": [
+      50.90098772,
+      80.40241717
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 25198,
+    "due_time": 37506,
+    "duration": 174,
+    "sensor_type": 1,
+    "memory_required": 17.16,
+    "priority": 4.0
+  },
+  {
+    "id": 40,
+    "source_task_id": 40,
+    "center_coordinate": [
+      -57.18390205,
+      83.66695534
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 66761,
+    "due_time": 86400,
+    "duration": 211,
+    "sensor_type": 1,
+    "memory_required": 48.059,
+    "priority": 5.0
+  },
+  {
+    "id": 41,
+    "source_task_id": 41,
+    "center_coordinate": [
+      34.06996945,
+      87.24726258
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 60597,
+    "due_time": 65967,
+    "duration": 97,
+    "sensor_type": 1,
+    "memory_required": 45.479,
+    "priority": 10.0
+  },
+  {
+    "id": 42,
+    "source_task_id": 42,
+    "center_coordinate": [
+      27.93235202,
+      106.42348203
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 26159,
+    "due_time": 38860,
+    "duration": 134,
+    "sensor_type": 1,
+    "memory_required": 24.477,
+    "priority": 10.0
+  },
+  {
+    "id": 43,
+    "source_task_id": 43,
+    "center_coordinate": [
+      39.60697559,
+      119.9953312
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 25330,
+    "due_time": 38162,
+    "duration": 171,
+    "sensor_type": 1,
+    "memory_required": 16.502,
+    "priority": 4.0
+  },
+  {
+    "id": 44,
+    "source_task_id": 44,
+    "center_coordinate": [
+      30.86156928,
+      106.45799569
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 50506,
+    "due_time": 63469,
+    "duration": 208,
+    "sensor_type": 1,
+    "memory_required": 70.297,
+    "priority": 1.0
+  },
+  {
+    "id": 45,
+    "source_task_id": 45,
+    "center_coordinate": [
+      -52.05391412,
+      -66.93704564
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 0,
+    "due_time": 13094,
+    "duration": 94,
+    "sensor_type": 1,
+    "memory_required": 43.094,
+    "priority": 3.0
+  },
+  {
+    "id": 46,
+    "source_task_id": 46,
+    "center_coordinate": [
+      34.47795078,
+      100.84955408
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 55918,
+    "due_time": 76343,
+    "duration": 131,
+    "sensor_type": 1,
+    "memory_required": 38.739,
+    "priority": 4.0
+  },
+  {
+    "id": 47,
+    "source_task_id": 47,
+    "center_coordinate": [
+      7.39665661,
+      128.83023528
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 38833,
+    "due_time": 44989,
+    "duration": 168,
+    "sensor_type": 1,
+    "memory_required": 47.733,
+    "priority": 6.0
+  },
+  {
+    "id": 48,
+    "source_task_id": 48,
+    "center_coordinate": [
+      -58.25285232,
+      110.91769503
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 0,
+    "due_time": 13487,
+    "duration": 205,
+    "sensor_type": 1,
+    "memory_required": 42.772,
+    "priority": 1.0
+  },
+  {
+    "id": 49,
+    "source_task_id": 49,
+    "center_coordinate": [
+      35.64408872,
+      122.96948547
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 49408,
+    "due_time": 63026,
+    "duration": 91,
+    "sensor_type": 1,
+    "memory_required": 18.893,
+    "priority": 7.0
+  },
+  {
+    "id": 50,
+    "source_task_id": 50,
+    "center_coordinate": [
+      40.6006098,
+      118.78518722
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 30753,
+    "due_time": 44502,
+    "duration": 128,
+    "sensor_type": 1,
+    "memory_required": 61.383,
+    "priority": 3.0
+  },
+  {
+    "id": 51,
+    "source_task_id": 51,
+    "center_coordinate": [
+      44.85844537,
+      123.83828863
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 47540,
+    "due_time": 61420,
+    "duration": 165,
+    "sensor_type": 1,
+    "memory_required": 42.89,
+    "priority": 8.0
+  },
+  {
+    "id": 52,
+    "source_task_id": 52,
+    "center_coordinate": [
+      30.44069308,
+      91.47659344
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 41198,
+    "due_time": 62409,
+    "duration": 202,
+    "sensor_type": 1,
+    "memory_required": 51.565,
+    "priority": 5.0
+  },
+  {
+    "id": 53,
+    "source_task_id": 53,
+    "center_coordinate": [
+      -28.19477768,
+      7.6152055
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 12994,
+    "due_time": 19936,
+    "duration": 239,
+    "sensor_type": 1,
+    "memory_required": 56.248,
+    "priority": 6.0
+  },
+  {
+    "id": 54,
+    "source_task_id": 54,
+    "center_coordinate": [
+      36.77072932,
+      75.87359165
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 42168,
+    "due_time": 56441,
+    "duration": 125,
+    "sensor_type": 1,
+    "memory_required": 50.378,
+    "priority": 7.0
+  },
+  {
+    "id": 55,
+    "source_task_id": 55,
+    "center_coordinate": [
+      39.29805775,
+      95.11756524
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 47842,
+    "due_time": 58645,
+    "duration": 162,
+    "sensor_type": 1,
+    "memory_required": 66.508,
+    "priority": 10.0
+  },
+  {
+    "id": 56,
+    "source_task_id": 56,
+    "center_coordinate": [
+      1.25975403,
+      -99.97276688
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 17492,
+    "due_time": 28426,
+    "duration": 199,
+    "sensor_type": 1,
+    "memory_required": 41.612,
+    "priority": 6.0
+  },
+  {
+    "id": 57,
+    "source_task_id": 57,
+    "center_coordinate": [
+      41.05637906,
+      97.95112335
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 50781,
+    "due_time": 61846,
+    "duration": 236,
+    "sensor_type": 1,
+    "memory_required": 58.273,
+    "priority": 8.0
+  },
+  {
+    "id": 58,
+    "source_task_id": 58,
+    "center_coordinate": [
+      20.36023989,
+      95.54995387
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 51303,
+    "due_time": 69699,
+    "duration": 122,
+    "sensor_type": 1,
+    "memory_required": 20.866,
+    "priority": 1.0
+  },
+  {
+    "id": 59,
+    "source_task_id": 59,
+    "center_coordinate": [
+      -31.40373696,
+      -69.62081473
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 18189,
+    "due_time": 22316,
+    "duration": 159,
+    "sensor_type": 1,
+    "memory_required": 59.551,
+    "priority": 6.0
+  },
+  {
+    "id": 60,
+    "source_task_id": 60,
+    "center_coordinate": [
+      14.4300013,
+      112.2653257
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 48602,
+    "due_time": 60060,
+    "duration": 196,
+    "sensor_type": 1,
+    "memory_required": 53.912,
+    "priority": 4.0
+  },
+  {
+    "id": 61,
+    "source_task_id": 61,
+    "center_coordinate": [
+      -66.20179223,
+      98.15859364
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 25788,
+    "due_time": 37377,
+    "duration": 233,
+    "sensor_type": 1,
+    "memory_required": 19.814,
+    "priority": 8.0
+  },
+  {
+    "id": 62,
+    "source_task_id": 62,
+    "center_coordinate": [
+      19.21662514,
+      79.61484956
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 68247,
+    "due_time": 79967,
+    "duration": 119,
+    "sensor_type": 1,
+    "memory_required": 31.659,
+    "priority": 1.0
+  },
+  {
+    "id": 63,
+    "source_task_id": 63,
+    "center_coordinate": [
+      41.84953614,
+      81.65404808
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 66382,
+    "due_time": 78233,
+    "duration": 156,
+    "sensor_type": 1,
+    "memory_required": 68.227,
+    "priority": 3.0
+  },
+  {
+    "id": 64,
+    "source_task_id": 64,
+    "center_coordinate": [
+      -61.58576045,
+      18.37364133
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 27045,
+    "due_time": 46227,
+    "duration": 193,
+    "sensor_type": 1,
+    "memory_required": 31.923,
+    "priority": 7.0
+  },
+  {
+    "id": 65,
+    "source_task_id": 65,
+    "center_coordinate": [
+      3.72426618,
+      129.76337945
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 53054,
+    "due_time": 57967,
+    "duration": 230,
+    "sensor_type": 1,
+    "memory_required": 64.489,
+    "priority": 1.0
+  },
+  {
+    "id": 66,
+    "source_task_id": 66,
+    "center_coordinate": [
+      49.44671812,
+      110.3142805
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 63686,
+    "due_time": 75930,
+    "duration": 116,
+    "sensor_type": 1,
+    "memory_required": 24.364,
+    "priority": 8.0
+  },
+  {
+    "id": 67,
+    "source_task_id": 67,
+    "center_coordinate": [
+      -2.9931575,
+      169.51035543
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 27677,
+    "due_time": 40052,
+    "duration": 153,
+    "sensor_type": 1,
+    "memory_required": 32.807,
+    "priority": 8.0
+  },
+  {
+    "id": 68,
+    "source_task_id": 68,
+    "center_coordinate": [
+      3.24713828,
+      124.13393568
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 43062,
+    "due_time": 55568,
+    "duration": 190,
+    "sensor_type": 1,
+    "memory_required": 18.868,
+    "priority": 9.0
+  },
+  {
+    "id": 69,
+    "source_task_id": 69,
+    "center_coordinate": [
+      8.55266849,
+      130.81616533
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 35149,
+    "due_time": 47786,
+    "duration": 227,
+    "sensor_type": 1,
+    "memory_required": 55.909,
+    "priority": 3.0
+  },
+  {
+    "id": 70,
+    "source_task_id": 70,
+    "center_coordinate": [
+      19.52515651,
+      76.85740739
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 49157,
+    "due_time": 54725,
+    "duration": 113,
+    "sensor_type": 1,
+    "memory_required": 54.44,
+    "priority": 4.0
+  },
+  {
+    "id": 71,
+    "source_task_id": 71,
+    "center_coordinate": [
+      30.44578447,
+      121.57951728
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 69143,
+    "due_time": 74842,
+    "duration": 150,
+    "sensor_type": 1,
+    "memory_required": 76.688,
+    "priority": 9.0
+  },
+  {
+    "id": 72,
+    "source_task_id": 72,
+    "center_coordinate": [
+      -13.98832464,
+      -143.23408226
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 49557,
+    "due_time": 62587,
+    "duration": 187,
+    "sensor_type": 1,
+    "memory_required": 31.484,
+    "priority": 1.0
+  },
+  {
+    "id": 73,
+    "source_task_id": 73,
+    "center_coordinate": [
+      41.97168164,
+      85.35315833
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 40869,
+    "due_time": 54030,
+    "duration": 224,
+    "sensor_type": 1,
+    "memory_required": 37.112,
+    "priority": 10.0
+  },
+  {
+    "id": 74,
+    "source_task_id": 74,
+    "center_coordinate": [
+      26.00545419,
+      85.71170443
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 29773,
+    "due_time": 43065,
+    "duration": 110,
+    "sensor_type": 1,
+    "memory_required": 12.913,
+    "priority": 10.0
+  },
+  {
+    "id": 75,
+    "source_task_id": 75,
+    "center_coordinate": [
+      25.73090254,
+      -21.20751357
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 47815,
+    "due_time": 68438,
+    "duration": 147,
+    "sensor_type": 1,
+    "memory_required": 39.651,
+    "priority": 5.0
+  },
+  {
+    "id": 76,
+    "source_task_id": 76,
+    "center_coordinate": [
+      52.2720999,
+      131.53614413
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 69913,
+    "due_time": 76267,
+    "duration": 184,
+    "sensor_type": 1,
+    "memory_required": 41.851,
+    "priority": 3.0
+  },
+  {
+    "id": 77,
+    "source_task_id": 77,
+    "center_coordinate": [
+      44.97152564,
+      108.3633495
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 46949,
+    "due_time": 53434,
+    "duration": 221,
+    "sensor_type": 1,
+    "memory_required": 49.745,
+    "priority": 10.0
+  },
+  {
+    "id": 78,
+    "source_task_id": 78,
+    "center_coordinate": [
+      62.21029708,
+      15.29375775
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 60548,
+    "due_time": 74364,
+    "duration": 107,
+    "sensor_type": 1,
+    "memory_required": 21.059,
+    "priority": 9.0
+  },
+  {
+    "id": 79,
+    "source_task_id": 79,
+    "center_coordinate": [
+      15.34541895,
+      127.08512704
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 22792,
+    "due_time": 36739,
+    "duration": 144,
+    "sensor_type": 1,
+    "memory_required": 35.716,
+    "priority": 9.0
+  },
+  {
+    "id": 80,
+    "source_task_id": 80,
+    "center_coordinate": [
+      13.38761089,
+      -95.78248147
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 61690,
+    "due_time": 75768,
+    "duration": 181,
+    "sensor_type": 1,
+    "memory_required": 18.917,
+    "priority": 1.0
+  },
+  {
+    "id": 81,
+    "source_task_id": 81,
+    "center_coordinate": [
+      46.53951339,
+      88.60290544
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 12821,
+    "due_time": 34230,
+    "duration": 218,
+    "sensor_type": 1,
+    "memory_required": 40.353,
+    "priority": 7.0
+  },
+  {
+    "id": 82,
+    "source_task_id": 82,
+    "center_coordinate": [
+      25.84234858,
+      126.62094535
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 9785,
+    "due_time": 16925,
+    "duration": 104,
+    "sensor_type": 1,
+    "memory_required": 37.518,
+    "priority": 6.0
+  },
+  {
+    "id": 83,
+    "source_task_id": 83,
+    "center_coordinate": [
+      -33.62952683,
+      90.87413966
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 74176,
+    "due_time": 77846,
+    "duration": 141,
+    "sensor_type": 1,
+    "memory_required": 51.012,
+    "priority": 5.0
+  },
+  {
+    "id": 84,
+    "source_task_id": 84,
+    "center_coordinate": [
+      44.73581423,
+      88.75789043
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 12238,
+    "due_time": 23239,
+    "duration": 178,
+    "sensor_type": 1,
+    "memory_required": 17.272,
+    "priority": 2.0
+  },
+  {
+    "id": 85,
+    "source_task_id": 85,
+    "center_coordinate": [
+      5.48249077,
+      85.40625616
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 18581,
+    "due_time": 29713,
+    "duration": 215,
+    "sensor_type": 1,
+    "memory_required": 15.726,
+    "priority": 2.0
+  },
+  {
+    "id": 86,
+    "source_task_id": 86,
+    "center_coordinate": [
+      26.02389361,
+      -113.48903775
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 75137,
+    "due_time": 86400,
+    "duration": 101,
+    "sensor_type": 1,
+    "memory_required": 47.117,
+    "priority": 3.0
+  },
+  {
+    "id": 87,
+    "source_task_id": 87,
+    "center_coordinate": [
+      22.98690101,
+      119.94568207
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 25664,
+    "due_time": 44258,
+    "duration": 138,
+    "sensor_type": 1,
+    "memory_required": 22.514,
+    "priority": 4.0
+  },
+  {
+    "id": 88,
+    "source_task_id": 88,
+    "center_coordinate": [
+      26.8399523,
+      112.85842115
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 33869,
+    "due_time": 38194,
+    "duration": 175,
+    "sensor_type": 1,
+    "memory_required": 24.548,
+    "priority": 4.0
+  },
+  {
+    "id": 89,
+    "source_task_id": 89,
+    "center_coordinate": [
+      12.08544575,
+      124.16060828
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 4930,
+    "due_time": 9386,
+    "duration": 212,
+    "sensor_type": 1,
+    "memory_required": 80.187,
+    "priority": 4.0
+  },
+  {
+    "id": 90,
+    "source_task_id": 90,
+    "center_coordinate": [
+      28.79364026,
+      111.84834955
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 21241,
+    "due_time": 33028,
+    "duration": 98,
+    "sensor_type": 1,
+    "memory_required": 68.091,
+    "priority": 2.0
+  },
+  {
+    "id": 91,
+    "source_task_id": 91,
+    "center_coordinate": [
+      -32.03280256,
+      120.55128017
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 2901,
+    "due_time": 14819,
+    "duration": 135,
+    "sensor_type": 1,
+    "memory_required": 21.477,
+    "priority": 5.0
+  },
+  {
+    "id": 92,
+    "source_task_id": 92,
+    "center_coordinate": [
+      29.6077668,
+      120.47317234
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 22376,
+    "due_time": 34425,
+    "duration": 172,
+    "sensor_type": 1,
+    "memory_required": 30.638,
+    "priority": 1.0
+  },
+  {
+    "id": 93,
+    "source_task_id": 93,
+    "center_coordinate": [
+      13.57218515,
+      80.87757358
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 24747,
+    "due_time": 44127,
+    "duration": 209,
+    "sensor_type": 1,
+    "memory_required": 61.514,
+    "priority": 2.0
+  },
+  {
+    "id": 94,
+    "source_task_id": 94,
+    "center_coordinate": [
+      27.13465589,
+      -83.57609543
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 13977,
+    "due_time": 19088,
+    "duration": 95,
+    "sensor_type": 1,
+    "memory_required": 48.206,
+    "priority": 2.0
+  },
+  {
+    "id": 95,
+    "source_task_id": 95,
+    "center_coordinate": [
+      4.33486151,
+      93.79983183
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 35878,
+    "due_time": 48320,
+    "duration": 132,
+    "sensor_type": 1,
+    "memory_required": 21.707,
+    "priority": 9.0
+  },
+  {
+    "id": 96,
+    "source_task_id": 96,
+    "center_coordinate": [
+      5.36070874,
+      83.83858929
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 16840,
+    "due_time": 29413,
+    "duration": 169,
+    "sensor_type": 1,
+    "memory_required": 64.912,
+    "priority": 6.0
+  },
+  {
+    "id": 97,
+    "source_task_id": 97,
+    "center_coordinate": [
+      9.08272312,
+      86.81847064
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 30342,
+    "due_time": 43046,
+    "duration": 206,
+    "sensor_type": 1,
+    "memory_required": 15.64,
+    "priority": 8.0
+  },
+  {
+    "id": 98,
+    "source_task_id": 98,
+    "center_coordinate": [
+      6.95575811,
+      92.35131507
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 15564,
+    "due_time": 28399,
+    "duration": 92,
+    "sensor_type": 1,
+    "memory_required": 30.855,
+    "priority": 9.0
+  },
+  {
+    "id": 99,
+    "source_task_id": 99,
+    "center_coordinate": [
+      -38.07885344,
+      -30.91304527
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 11554,
+    "due_time": 31720,
+    "duration": 129,
+    "sensor_type": 1,
+    "memory_required": 61.819,
+    "priority": 1.0
+  },
+  {
+    "id": 100,
+    "source_task_id": 100,
+    "center_coordinate": [
+      51.96985664,
+      126.82631528
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 42987,
+    "due_time": 48884,
+    "duration": 166,
+    "sensor_type": 1,
+    "memory_required": 47.901,
+    "priority": 5.0
+  },
+  {
+    "id": 101,
+    "source_task_id": 101,
+    "center_coordinate": [
+      50.96466537,
+      80.41056504
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 27616,
+    "due_time": 40844,
+    "duration": 203,
+    "sensor_type": 1,
+    "memory_required": 51.969,
+    "priority": 4.0
+  },
+  {
+    "id": 102,
+    "source_task_id": 102,
+    "center_coordinate": [
+      54.7123227,
+      117.8231838
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 23072,
+    "due_time": 36431,
+    "duration": 240,
+    "sensor_type": 1,
+    "memory_required": 46.398,
+    "priority": 7.0
+  },
+  {
+    "id": 103,
+    "source_task_id": 103,
+    "center_coordinate": [
+      24.03108458,
+      96.81176645
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 42443,
+    "due_time": 55933,
+    "duration": 126,
+    "sensor_type": 1,
+    "memory_required": 21.431,
+    "priority": 6.0
+  },
+  {
+    "id": 104,
+    "source_task_id": 104,
+    "center_coordinate": [
+      19.44868325,
+      114.96976328
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 29391,
+    "due_time": 43012,
+    "duration": 163,
+    "sensor_type": 1,
+    "memory_required": 30.583,
+    "priority": 6.0
+  },
+  {
+    "id": 105,
+    "source_task_id": 105,
+    "center_coordinate": [
+      32.55744662,
+      117.50796669
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 17472,
+    "due_time": 38424,
+    "duration": 200,
+    "sensor_type": 1,
+    "memory_required": 51.905,
+    "priority": 5.0
+  },
+  {
+    "id": 106,
+    "source_task_id": 106,
+    "center_coordinate": [
+      23.3755724,
+      98.79612621
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 14848,
+    "due_time": 21531,
+    "duration": 237,
+    "sensor_type": 1,
+    "memory_required": 30.717,
+    "priority": 7.0
+  },
+  {
+    "id": 107,
+    "source_task_id": 107,
+    "center_coordinate": [
+      42.83508961,
+      11.08205215
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 31067,
+    "due_time": 45081,
+    "duration": 123,
+    "sensor_type": 1,
+    "memory_required": 36.365,
+    "priority": 6.0
+  },
+  {
+    "id": 108,
+    "source_task_id": 108,
+    "center_coordinate": [
+      39.91344026,
+      76.33183944
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 37370,
+    "due_time": 51515,
+    "duration": 160,
+    "sensor_type": 1,
+    "memory_required": 62.226,
+    "priority": 4.0
+  },
+  {
+    "id": 109,
+    "source_task_id": 109,
+    "center_coordinate": [
+      50.27368005,
+      102.08555789
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 33478,
+    "due_time": 47754,
+    "duration": 197,
+    "sensor_type": 1,
+    "memory_required": 53.98,
+    "priority": 8.0
+  },
+  {
+    "id": 110,
+    "source_task_id": 110,
+    "center_coordinate": [
+      48.3243279,
+      -65.2465003
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 33401,
+    "due_time": 44207,
+    "duration": 234,
+    "sensor_type": 1,
+    "memory_required": 67.704,
+    "priority": 7.0
+  },
+  {
+    "id": 111,
+    "source_task_id": 111,
+    "center_coordinate": [
+      37.33390186,
+      82.75676562
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 24565,
+    "due_time": 42702,
+    "duration": 120,
+    "sensor_type": 1,
+    "memory_required": 57.421,
+    "priority": 10.0
+  },
+  {
+    "id": 112,
+    "source_task_id": 112,
+    "center_coordinate": [
+      46.52499927,
+      122.82741921
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 38411,
+    "due_time": 42279,
+    "duration": 157,
+    "sensor_type": 1,
+    "memory_required": 59.164,
+    "priority": 8.0
+  },
+  {
+    "id": 113,
+    "source_task_id": 113,
+    "center_coordinate": [
+      -17.6141039,
+      -34.65451403
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 36261,
+    "due_time": 47460,
+    "duration": 194,
+    "sensor_type": 1,
+    "memory_required": 21.677,
+    "priority": 5.0
+  },
+  {
+    "id": 114,
+    "source_task_id": 114,
+    "center_coordinate": [
+      32.24652917,
+      108.44288414
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 56709,
+    "due_time": 68039,
+    "duration": 231,
+    "sensor_type": 1,
+    "memory_required": 26.667,
+    "priority": 6.0
+  },
+  {
+    "id": 115,
+    "source_task_id": 115,
+    "center_coordinate": [
+      23.25217722,
+      75.08729759
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 34730,
+    "due_time": 46191,
+    "duration": 117,
+    "sensor_type": 1,
+    "memory_required": 40.826,
+    "priority": 5.0
+  },
+  {
+    "id": 116,
+    "source_task_id": 116,
+    "center_coordinate": [
+      19.65811143,
+      91.64107286
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 25723,
+    "due_time": 37315,
+    "duration": 154,
+    "sensor_type": 1,
+    "memory_required": 67.295,
+    "priority": 8.0
+  },
+  {
+    "id": 117,
+    "source_task_id": 117,
+    "center_coordinate": [
+      30.01018955,
+      96.56170882
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 23333,
+    "due_time": 27856,
+    "duration": 191,
+    "sensor_type": 1,
+    "memory_required": 21.761,
+    "priority": 7.0
+  },
+  {
+    "id": 118,
+    "source_task_id": 118,
+    "center_coordinate": [
+      47.40835245,
+      20.53621588
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 53389,
+    "due_time": 58043,
+    "duration": 228,
+    "sensor_type": 1,
+    "memory_required": 34.157,
+    "priority": 2.0
+  },
+  {
+    "id": 119,
+    "source_task_id": 119,
+    "center_coordinate": [
+      14.10736088,
+      109.16051024
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 47443,
+    "due_time": 59428,
+    "duration": 114,
+    "sensor_type": 1,
+    "memory_required": 41.736,
+    "priority": 1.0
+  },
+  {
+    "id": 120,
+    "source_task_id": 120,
+    "center_coordinate": [
+      38.1850775,
+      101.88684207
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 26930,
+    "due_time": 39046,
+    "duration": 151,
+    "sensor_type": 1,
+    "memory_required": 21.559,
+    "priority": 7.0
+  },
+  {
+    "id": 121,
+    "source_task_id": 121,
+    "center_coordinate": [
+      9.65238243,
+      139.76867329
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 50249,
+    "due_time": 62496,
+    "duration": 188,
+    "sensor_type": 1,
+    "memory_required": 57.354,
+    "priority": 7.0
+  },
+  {
+    "id": 122,
+    "source_task_id": 122,
+    "center_coordinate": [
+      21.6786124,
+      132.39693471
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 46340,
+    "due_time": 65918,
+    "duration": 225,
+    "sensor_type": 1,
+    "memory_required": 27.525,
+    "priority": 1.0
+  },
+  {
+    "id": 123,
+    "source_task_id": 123,
+    "center_coordinate": [
+      16.36513167,
+      97.68717486
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 35280,
+    "due_time": 40589,
+    "duration": 111,
+    "sensor_type": 1,
+    "memory_required": 55.574,
+    "priority": 6.0
+  },
+  {
+    "id": 124,
+    "source_task_id": 124,
+    "center_coordinate": [
+      45.78948511,
+      113.95017192
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 49547,
+    "due_time": 54987,
+    "duration": 148,
+    "sensor_type": 1,
+    "memory_required": 77.112,
+    "priority": 5.0
+  },
+  {
+    "id": 125,
+    "source_task_id": 125,
+    "center_coordinate": [
+      15.48129241,
+      114.69174129
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 47061,
+    "due_time": 59832,
+    "duration": 185,
+    "sensor_type": 1,
+    "memory_required": 54.392,
+    "priority": 7.0
+  },
+  {
+    "id": 126,
+    "source_task_id": 126,
+    "center_coordinate": [
+      18.82663983,
+      -104.5030609
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 63490,
+    "due_time": 76392,
+    "duration": 222,
+    "sensor_type": 1,
+    "memory_required": 54.877,
+    "priority": 3.0
+  },
+  {
+    "id": 127,
+    "source_task_id": 127,
+    "center_coordinate": [
+      51.45223289,
+      79.0526869
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 42010,
+    "due_time": 55043,
+    "duration": 108,
+    "sensor_type": 1,
+    "memory_required": 42.509,
+    "priority": 8.0
+  },
+  {
+    "id": 128,
+    "source_task_id": 128,
+    "center_coordinate": [
+      7.03003512,
+      103.8111518
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 63807,
+    "due_time": 84171,
+    "duration": 145,
+    "sensor_type": 1,
+    "memory_required": 29.484,
+    "priority": 2.0
+  },
+  {
+    "id": 129,
+    "source_task_id": 129,
+    "center_coordinate": [
+      30.98534921,
+      -74.67840077
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 75576,
+    "due_time": 81671,
+    "duration": 182,
+    "sensor_type": 1,
+    "memory_required": 56.623,
+    "priority": 8.0
+  },
+  {
+    "id": 130,
+    "source_task_id": 130,
+    "center_coordinate": [
+      3.10351459,
+      92.02789869
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 34703,
+    "due_time": 40929,
+    "duration": 219,
+    "sensor_type": 1,
+    "memory_required": 24.219,
+    "priority": 9.0
+  },
+  {
+    "id": 131,
+    "source_task_id": 131,
+    "center_coordinate": [
+      32.75189644,
+      89.33349363
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 65303,
+    "due_time": 78860,
+    "duration": 105,
+    "sensor_type": 1,
+    "memory_required": 27.627,
+    "priority": 1.0
+  },
+  {
+    "id": 132,
+    "source_task_id": 132,
+    "center_coordinate": [
+      10.01507263,
+      45.54246186
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 72712,
+    "due_time": 86400,
+    "duration": 142,
+    "sensor_type": 1,
+    "memory_required": 66.003,
+    "priority": 4.0
+  },
+  {
+    "id": 133,
+    "source_task_id": 133,
+    "center_coordinate": [
+      5.08419901,
+      114.15859745
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 47468,
+    "due_time": 61287,
+    "duration": 179,
+    "sensor_type": 1,
+    "memory_required": 25.914,
+    "priority": 1.0
+  },
+  {
+    "id": 134,
+    "source_task_id": 134,
+    "center_coordinate": [
+      63.41672442,
+      -63.20756912
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 65250,
+    "due_time": 86400,
+    "duration": 216,
+    "sensor_type": 1,
+    "memory_required": 53.686,
+    "priority": 4.0
+  },
+  {
+    "id": 135,
+    "source_task_id": 135,
+    "center_coordinate": [
+      32.14404777,
+      82.97246375
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 45893,
+    "due_time": 52774,
+    "duration": 102,
+    "sensor_type": 1,
+    "memory_required": 45.547,
+    "priority": 3.0
+  },
+  {
+    "id": 136,
+    "source_task_id": 136,
+    "center_coordinate": [
+      49.85975559,
+      104.65325694
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 58312,
+    "due_time": 65324,
+    "duration": 139,
+    "sensor_type": 1,
+    "memory_required": 50.08,
+    "priority": 2.0
+  },
+  {
+    "id": 137,
+    "source_task_id": 137,
+    "center_coordinate": [
+      64.60279061,
+      -68.50675677
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 0,
+    "due_time": 14343,
+    "duration": 176,
+    "sensor_type": 1,
+    "memory_required": 36.518,
+    "priority": 5.0
+  },
+  {
+    "id": 138,
+    "source_task_id": 138,
+    "center_coordinate": [
+      19.81201638,
+      111.64270771
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 50651,
+    "due_time": 61524,
+    "duration": 213,
+    "sensor_type": 1,
+    "memory_required": 46.923,
+    "priority": 7.0
+  },
+  {
+    "id": 139,
+    "source_task_id": 139,
+    "center_coordinate": [
+      26.19006233,
+      126.2561863
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 34316,
+    "due_time": 45320,
+    "duration": 99,
+    "sensor_type": 1,
+    "memory_required": 46.612,
+    "priority": 6.0
+  },
+  {
+    "id": 140,
+    "source_task_id": 140,
+    "center_coordinate": [
+      9.12475733,
+      74.84972315
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 5669,
+    "due_time": 24004,
+    "duration": 136,
+    "sensor_type": 1,
+    "memory_required": 26.217,
+    "priority": 6.0
+  },
+  {
+    "id": 141,
+    "source_task_id": 141,
+    "center_coordinate": [
+      48.35296101,
+      124.36825275
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 33452,
+    "due_time": 37518,
+    "duration": 173,
+    "sensor_type": 1,
+    "memory_required": 46.216,
+    "priority": 5.0
+  },
+  {
+    "id": 142,
+    "source_task_id": 142,
+    "center_coordinate": [
+      31.43419609,
+      99.1101566
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 61702,
+    "due_time": 73099,
+    "duration": 210,
+    "sensor_type": 1,
+    "memory_required": 15.217,
+    "priority": 9.0
+  },
+  {
+    "id": 143,
+    "source_task_id": 143,
+    "center_coordinate": [
+      46.38584276,
+      130.56622293
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 59603,
+    "due_time": 71131,
+    "duration": 96,
+    "sensor_type": 1,
+    "memory_required": 38.454,
+    "priority": 8.0
+  },
+  {
+    "id": 144,
+    "source_task_id": 144,
+    "center_coordinate": [
+      32.81879904,
+      99.7667797
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 68143,
+    "due_time": 79802,
+    "duration": 133,
+    "sensor_type": 1,
+    "memory_required": 69.626,
+    "priority": 1.0
+  },
+  {
+    "id": 145,
+    "source_task_id": 145,
+    "center_coordinate": [
+      -17.49465142,
+      -168.56984153
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 17422,
+    "due_time": 29212,
+    "duration": 170,
+    "sensor_type": 1,
+    "memory_required": 45.586,
+    "priority": 6.0
+  },
+  {
+    "id": 146,
+    "source_task_id": 146,
+    "center_coordinate": [
+      45.05405579,
+      87.91815649
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 16015,
+    "due_time": 35136,
+    "duration": 207,
+    "sensor_type": 1,
+    "memory_required": 40.695,
+    "priority": 8.0
+  },
+  {
+    "id": 147,
+    "source_task_id": 147,
+    "center_coordinate": [
+      51.05219352,
+      130.38822656
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 50734,
+    "due_time": 55586,
+    "duration": 93,
+    "sensor_type": 1,
+    "memory_required": 61.345,
+    "priority": 6.0
+  },
+  {
+    "id": 148,
+    "source_task_id": 148,
+    "center_coordinate": [
+      -4.15348763,
+      -109.56060804
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 22146,
+    "due_time": 34329,
+    "duration": 130,
+    "sensor_type": 1,
+    "memory_required": 41.009,
+    "priority": 9.0
+  },
+  {
+    "id": 149,
+    "source_task_id": 149,
+    "center_coordinate": [
+      39.75204665,
+      125.15257689
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 37232,
+    "due_time": 49546,
+    "duration": 167,
+    "sensor_type": 1,
+    "memory_required": 60.047,
+    "priority": 9.0
+  },
+  {
+    "id": 150,
+    "source_task_id": 150,
+    "center_coordinate": [
+      9.74107957,
+      110.31869937
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 36116,
+    "due_time": 48561,
+    "duration": 204,
+    "sensor_type": 1,
+    "memory_required": 53.215,
+    "priority": 8.0
+  },
+  {
+    "id": 151,
+    "source_task_id": 151,
+    "center_coordinate": [
+      45.55535385,
+      131.23610998
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 1709,
+    "due_time": 14285,
+    "duration": 90,
+    "sensor_type": 1,
+    "memory_required": 28.024,
+    "priority": 7.0
+  },
+  {
+    "id": 152,
+    "source_task_id": 152,
+    "center_coordinate": [
+      31.57193592,
+      90.0819594
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 42256,
+    "due_time": 62163,
+    "duration": 127,
+    "sensor_type": 1,
+    "memory_required": 24.502,
+    "priority": 1.0
+  },
+  {
+    "id": 153,
+    "source_task_id": 153,
+    "center_coordinate": [
+      23.53437751,
+      -23.78923355
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 35537,
+    "due_time": 41175,
+    "duration": 164,
+    "sensor_type": 1,
+    "memory_required": 28.032,
+    "priority": 10.0
+  },
+  {
+    "id": 154,
+    "source_task_id": 154,
+    "center_coordinate": [
+      44.38580191,
+      121.24514885
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 28786,
+    "due_time": 41755,
+    "duration": 201,
+    "sensor_type": 1,
+    "memory_required": 23.616,
+    "priority": 6.0
+  },
+  {
+    "id": 155,
+    "source_task_id": 155,
+    "center_coordinate": [
+      25.93423417,
+      83.01978141
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 18322,
+    "due_time": 31422,
+    "duration": 238,
+    "sensor_type": 1,
+    "memory_required": 50.213,
+    "priority": 5.0
+  },
+  {
+    "id": 156,
+    "source_task_id": 156,
+    "center_coordinate": [
+      -15.20077479,
+      97.87255693
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 36741,
+    "due_time": 49972,
+    "duration": 124,
+    "sensor_type": 1,
+    "memory_required": 49.289,
+    "priority": 10.0
+  },
+  {
+    "id": 157,
+    "source_task_id": 157,
+    "center_coordinate": [
+      16.67424635,
+      112.51871403
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 15747,
+    "due_time": 29109,
+    "duration": 161,
+    "sensor_type": 1,
+    "memory_required": 23.878,
+    "priority": 6.0
+  },
+  {
+    "id": 158,
+    "source_task_id": 158,
+    "center_coordinate": [
+      7.9338592,
+      121.50612033
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 45908,
+    "due_time": 66601,
+    "duration": 198,
+    "sensor_type": 1,
+    "memory_required": 64.229,
+    "priority": 7.0
+  },
+  {
+    "id": 159,
+    "source_task_id": 159,
+    "center_coordinate": [
+      -38.52480839,
+      -175.23538494
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 39443,
+    "due_time": 45867,
+    "duration": 235,
+    "sensor_type": 1,
+    "memory_required": 38.934,
+    "priority": 6.0
+  },
+  {
+    "id": 160,
+    "source_task_id": 160,
+    "center_coordinate": [
+      11.49026482,
+      80.65517718
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 18012,
+    "due_time": 31767,
+    "duration": 121,
+    "sensor_type": 1,
+    "memory_required": 37.227,
+    "priority": 10.0
+  },
+  {
+    "id": 161,
+    "source_task_id": 161,
+    "center_coordinate": [
+      -21.47721103,
+      -11.73410634
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 44512,
+    "due_time": 58398,
+    "duration": 158,
+    "sensor_type": 1,
+    "memory_required": 26.193,
+    "priority": 6.0
+  },
+  {
+    "id": 162,
+    "source_task_id": 162,
+    "center_coordinate": [
+      18.66737122,
+      120.32575668
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 19776,
+    "due_time": 33793,
+    "duration": 195,
+    "sensor_type": 1,
+    "memory_required": 54.965,
+    "priority": 1.0
+  },
+  {
+    "id": 163,
+    "source_task_id": 163,
+    "center_coordinate": [
+      32.31918217,
+      112.77648241
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 24747,
+    "due_time": 38895,
+    "duration": 232,
+    "sensor_type": 1,
+    "memory_required": 50.596,
+    "priority": 4.0
+  },
+  {
+    "id": 164,
+    "source_task_id": 164,
+    "center_coordinate": [
+      -62.6675513,
+      -65.2928419
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 56878,
+    "due_time": 78357,
+    "duration": 118,
+    "sensor_type": 1,
+    "memory_required": 48.078,
+    "priority": 4.0
+  },
+  {
+    "id": 165,
+    "source_task_id": 165,
+    "center_coordinate": [
+      12.12153669,
+      91.7498813
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 66704,
+    "due_time": 70313,
+    "duration": 155,
+    "sensor_type": 1,
+    "memory_required": 40.591,
+    "priority": 10.0
+  },
+  {
+    "id": 166,
+    "source_task_id": 166,
+    "center_coordinate": [
+      49.87051939,
+      116.48609698
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 13299,
+    "due_time": 24239,
+    "duration": 192,
+    "sensor_type": 1,
+    "memory_required": 39.601,
+    "priority": 7.0
+  },
+  {
+    "id": 167,
+    "source_task_id": 167,
+    "center_coordinate": [
+      -60.16716681,
+      -57.35011759
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 51032,
+    "due_time": 62103,
+    "duration": 229,
+    "sensor_type": 1,
+    "memory_required": 21.894,
+    "priority": 3.0
+  },
+  {
+    "id": 168,
+    "source_task_id": 168,
+    "center_coordinate": [
+      39.2273855,
+      127.30167493
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 38207,
+    "due_time": 49409,
+    "duration": 115,
+    "sensor_type": 1,
+    "memory_required": 52.922,
+    "priority": 3.0
+  },
+  {
+    "id": 169,
+    "source_task_id": 169,
+    "center_coordinate": [
+      42.40421471,
+      93.56604685
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 44522,
+    "due_time": 55855,
+    "duration": 152,
+    "sensor_type": 1,
+    "memory_required": 29.634,
+    "priority": 8.0
+  },
+  {
+    "id": 170,
+    "source_task_id": 170,
+    "center_coordinate": [
+      29.19864412,
+      89.35632469
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 26151,
+    "due_time": 30415,
+    "duration": 189,
+    "sensor_type": 1,
+    "memory_required": 56.003,
+    "priority": 8.0
+  },
+  {
+    "id": 171,
+    "source_task_id": 171,
+    "center_coordinate": [
+      16.23493366,
+      131.7907788
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 23048,
+    "due_time": 27443,
+    "duration": 226,
+    "sensor_type": 1,
+    "memory_required": 53.21,
+    "priority": 6.0
+  },
+  {
+    "id": 172,
+    "source_task_id": 172,
+    "center_coordinate": [
+      -3.34395424,
+      54.52826673
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 73251,
+    "due_time": 84977,
+    "duration": 112,
+    "sensor_type": 1,
+    "memory_required": 66.878,
+    "priority": 4.0
+  },
+  {
+    "id": 173,
+    "source_task_id": 173,
+    "center_coordinate": [
+      38.5707177,
+      110.42990448
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 32115,
+    "due_time": 43972,
+    "duration": 149,
+    "sensor_type": 1,
+    "memory_required": 62.431,
+    "priority": 7.0
+  },
+  {
+    "id": 174,
+    "source_task_id": 174,
+    "center_coordinate": [
+      38.0086045,
+      127.01278758
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 26741,
+    "due_time": 38729,
+    "duration": 186,
+    "sensor_type": 1,
+    "memory_required": 37.645,
+    "priority": 8.0
+  },
+  {
+    "id": 175,
+    "source_task_id": 175,
+    "center_coordinate": [
+      -63.93549415,
+      92.01050069
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 65434,
+    "due_time": 84753,
+    "duration": 223,
+    "sensor_type": 1,
+    "memory_required": 69.304,
+    "priority": 6.0
+  },
+  {
+    "id": 176,
+    "source_task_id": 176,
+    "center_coordinate": [
+      30.57832885,
+      97.28047157
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 12899,
+    "due_time": 17949,
+    "duration": 109,
+    "sensor_type": 1,
+    "memory_required": 33.585,
+    "priority": 9.0
+  },
+  {
+    "id": 177,
+    "source_task_id": 177,
+    "center_coordinate": [
+      36.63438826,
+      112.95346115
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 27860,
+    "due_time": 33041,
+    "duration": 146,
+    "sensor_type": 1,
+    "memory_required": 21.509,
+    "priority": 8.0
+  },
+  {
+    "id": 178,
+    "source_task_id": 178,
+    "center_coordinate": [
+      -45.99718405,
+      -149.05941477
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 73888,
+    "due_time": 86400,
+    "duration": 183,
+    "sensor_type": 1,
+    "memory_required": 67.113,
+    "priority": 5.0
+  },
+  {
+    "id": 179,
+    "source_task_id": 179,
+    "center_coordinate": [
+      4.51122139,
+      127.45515806
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 28650,
+    "due_time": 41293,
+    "duration": 220,
+    "sensor_type": 1,
+    "memory_required": 31.766,
+    "priority": 2.0
+  },
+  {
+    "id": 180,
+    "source_task_id": 180,
+    "center_coordinate": [
+      -4.43267064,
+      84.19265329
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 1745,
+    "due_time": 14519,
+    "duration": 106,
+    "sensor_type": 1,
+    "memory_required": 51.257,
+    "priority": 6.0
+  },
+  {
+    "id": 181,
+    "source_task_id": 181,
+    "center_coordinate": [
+      13.92702006,
+      132.0978439
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 27946,
+    "due_time": 48051,
+    "duration": 143,
+    "sensor_type": 1,
+    "memory_required": 44.418,
+    "priority": 4.0
+  },
+  {
+    "id": 182,
+    "source_task_id": 182,
+    "center_coordinate": [
+      7.60292321,
+      90.32836887
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 45007,
+    "due_time": 50843,
+    "duration": 180,
+    "sensor_type": 1,
+    "memory_required": 22.423,
+    "priority": 6.0
+  },
+  {
+    "id": 183,
+    "source_task_id": 183,
+    "center_coordinate": [
+      -60.0797034,
+      -127.78009883
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 8563,
+    "due_time": 14530,
+    "duration": 217,
+    "sensor_type": 1,
+    "memory_required": 59.789,
+    "priority": 3.0
+  },
+  {
+    "id": 184,
+    "source_task_id": 184,
+    "center_coordinate": [
+      13.87907195,
+      90.98618656
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 55172,
+    "due_time": 68470,
+    "duration": 103,
+    "sensor_type": 1,
+    "memory_required": 60.926,
+    "priority": 3.0
+  },
+  {
+    "id": 185,
+    "source_task_id": 185,
+    "center_coordinate": [
+      3.94212703,
+      99.50770151
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 40604,
+    "due_time": 54033,
+    "duration": 140,
+    "sensor_type": 1,
+    "memory_required": 35.293,
+    "priority": 5.0
+  },
+  {
+    "id": 186,
+    "source_task_id": 186,
+    "center_coordinate": [
+      -44.75836933,
+      -120.87001024
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 13561,
+    "due_time": 27121,
+    "duration": 177,
+    "sensor_type": 1,
+    "memory_required": 55.965,
+    "priority": 8.0
+  },
+  {
+    "id": 187,
+    "source_task_id": 187,
+    "center_coordinate": [
+      16.97919981,
+      88.53790562
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 32754,
+    "due_time": 53645,
+    "duration": 214,
+    "sensor_type": 1,
+    "memory_required": 18.782,
+    "priority": 2.0
+  },
+  {
+    "id": 188,
+    "source_task_id": 188,
+    "center_coordinate": [
+      3.53715414,
+      82.39921368
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 39696,
+    "due_time": 46318,
+    "duration": 100,
+    "sensor_type": 1,
+    "memory_required": 37.531,
+    "priority": 2.0
+  },
+  {
+    "id": 189,
+    "source_task_id": 189,
+    "center_coordinate": [
+      39.37324285,
+      109.76979675
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 40181,
+    "due_time": 46934,
+    "duration": 137,
+    "sensor_type": 1,
+    "memory_required": 21.226,
+    "priority": 3.0
+  },
+  {
+    "id": 190,
+    "source_task_id": 190,
+    "center_coordinate": [
+      3.01030425,
+      92.5466482
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 28642,
+    "due_time": 42726,
+    "duration": 174,
+    "sensor_type": 1,
+    "memory_required": 50.961,
+    "priority": 8.0
+  },
+  {
+    "id": 191,
+    "source_task_id": 191,
+    "center_coordinate": [
+      -19.51556566,
+      -10.25612445
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 21362,
+    "due_time": 35577,
+    "duration": 211,
+    "sensor_type": 1,
+    "memory_required": 55.875,
+    "priority": 5.0
+  },
+  {
+    "id": 192,
+    "source_task_id": 192,
+    "center_coordinate": [
+      45.05769753,
+      126.33910831
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 59684,
+    "due_time": 74030,
+    "duration": 97,
+    "sensor_type": 1,
+    "memory_required": 28.75,
+    "priority": 8.0
+  },
+  {
+    "id": 193,
+    "source_task_id": 193,
+    "center_coordinate": [
+      42.21711522,
+      112.77701104
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 34896,
+    "due_time": 52972,
+    "duration": 134,
+    "sensor_type": 1,
+    "memory_required": 53.703,
+    "priority": 6.0
+  },
+  {
+    "id": 194,
+    "source_task_id": 194,
+    "center_coordinate": [
+      -32.74620631,
+      51.46981363
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 36326,
+    "due_time": 40133,
+    "duration": 171,
+    "sensor_type": 1,
+    "memory_required": 46.523,
+    "priority": 6.0
+  },
+  {
+    "id": 195,
+    "source_task_id": 195,
+    "center_coordinate": [
+      10.8206437,
+      106.89978534
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 53951,
+    "due_time": 65089,
+    "duration": 208,
+    "sensor_type": 1,
+    "memory_required": 23.568,
+    "priority": 3.0
+  },
+  {
+    "id": 196,
+    "source_task_id": 196,
+    "center_coordinate": [
+      18.41765845,
+      79.58978033
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 34638,
+    "due_time": 45907,
+    "duration": 94,
+    "sensor_type": 1,
+    "memory_required": 24.441,
+    "priority": 9.0
+  },
+  {
+    "id": 197,
+    "source_task_id": 197,
+    "center_coordinate": [
+      9.64476601,
+      91.5435086
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 44770,
+    "due_time": 56170,
+    "duration": 131,
+    "sensor_type": 1,
+    "memory_required": 65.751,
+    "priority": 3.0
+  },
+  {
+    "id": 198,
+    "source_task_id": 198,
+    "center_coordinate": [
+      32.4441901,
+      86.82842794
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 24673,
+    "due_time": 36204,
+    "duration": 168,
+    "sensor_type": 1,
+    "memory_required": 51.467,
+    "priority": 9.0
+  },
+  {
+    "id": 199,
+    "source_task_id": 199,
+    "center_coordinate": [
+      -56.37476652,
+      141.62371159
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 29539,
+    "due_time": 48401,
+    "duration": 205,
+    "sensor_type": 1,
+    "memory_required": 60.617,
+    "priority": 3.0
+  },
+  {
+    "id": 200,
+    "source_task_id": 200,
+    "center_coordinate": [
+      26.12221205,
+      111.05492222
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 53861,
+    "due_time": 58454,
+    "duration": 91,
+    "sensor_type": 1,
+    "memory_required": 37.743,
+    "priority": 10.0
+  },
+  {
+    "id": 201,
+    "source_task_id": 201,
+    "center_coordinate": [
+      19.51694333,
+      126.99438912
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 35094,
+    "due_time": 47018,
+    "duration": 128,
+    "sensor_type": 1,
+    "memory_required": 22.973,
+    "priority": 1.0
+  },
+  {
+    "id": 202,
+    "source_task_id": 202,
+    "center_coordinate": [
+      -0.20119773,
+      -101.30146948
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 36857,
+    "due_time": 48912,
+    "duration": 165,
+    "sensor_type": 1,
+    "memory_required": 45.328,
+    "priority": 8.0
+  },
+  {
+    "id": 203,
+    "source_task_id": 203,
+    "center_coordinate": [
+      16.4084902,
+      91.79877821
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 36427,
+    "due_time": 48613,
+    "duration": 202,
+    "sensor_type": 1,
+    "memory_required": 73.917,
+    "priority": 3.0
+  },
+  {
+    "id": 204,
+    "source_task_id": 204,
+    "center_coordinate": [
+      20.88039035,
+      105.77402658
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 64651,
+    "due_time": 76968,
+    "duration": 239,
+    "sensor_type": 1,
+    "memory_required": 40.784,
+    "priority": 4.0
+  },
+  {
+    "id": 205,
+    "source_task_id": 205,
+    "center_coordinate": [
+      55.08124823,
+      18.43075461
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 40827,
+    "due_time": 60475,
+    "duration": 125,
+    "sensor_type": 1,
+    "memory_required": 37.204,
+    "priority": 1.0
+  },
+  {
+    "id": 206,
+    "source_task_id": 206,
+    "center_coordinate": [
+      7.18253148,
+      94.29068487
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 49038,
+    "due_time": 54417,
+    "duration": 162,
+    "sensor_type": 1,
+    "memory_required": 33.976,
+    "priority": 9.0
+  },
+  {
+    "id": 207,
+    "source_task_id": 207,
+    "center_coordinate": [
+      -27.14257307,
+      -49.76741654
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 57272,
+    "due_time": 69982,
+    "duration": 199,
+    "sensor_type": 1,
+    "memory_required": 50.822,
+    "priority": 10.0
+  },
+  {
+    "id": 208,
+    "source_task_id": 208,
+    "center_coordinate": [
+      20.03949407,
+      109.89707206
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 65786,
+    "due_time": 78627,
+    "duration": 236,
+    "sensor_type": 1,
+    "memory_required": 56.856,
+    "priority": 1.0
+  },
+  {
+    "id": 209,
+    "source_task_id": 209,
+    "center_coordinate": [
+      9.97817069,
+      78.66854901
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 50684,
+    "due_time": 63656,
+    "duration": 122,
+    "sensor_type": 1,
+    "memory_required": 45.118,
+    "priority": 5.0
+  },
+  {
+    "id": 210,
+    "source_task_id": 210,
+    "center_coordinate": [
+      29.0375501,
+      104.28597299
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 61396,
+    "due_time": 74499,
+    "duration": 159,
+    "sensor_type": 1,
+    "memory_required": 29.18,
+    "priority": 5.0
+  },
+  {
+    "id": 211,
+    "source_task_id": 211,
+    "center_coordinate": [
+      46.97672069,
+      119.93460298
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 35280,
+    "due_time": 55714,
+    "duration": 196,
+    "sensor_type": 1,
+    "memory_required": 23.743,
+    "priority": 6.0
+  },
+  {
+    "id": 212,
+    "source_task_id": 212,
+    "center_coordinate": [
+      3.86782617,
+      130.59237997
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 62370,
+    "due_time": 68535,
+    "duration": 233,
+    "sensor_type": 1,
+    "memory_required": 33.809,
+    "priority": 10.0
+  },
+  {
+    "id": 213,
+    "source_task_id": 213,
+    "center_coordinate": [
+      48.30769311,
+      -132.05854706
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 57515,
+    "due_time": 71011,
+    "duration": 119,
+    "sensor_type": 1,
+    "memory_required": 39.89,
+    "priority": 6.0
+  },
+  {
+    "id": 214,
+    "source_task_id": 214,
+    "center_coordinate": [
+      11.34070362,
+      79.24991254
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 40164,
+    "due_time": 53791,
+    "duration": 156,
+    "sensor_type": 1,
+    "memory_required": 34.212,
+    "priority": 9.0
+  },
+  {
+    "id": 215,
+    "source_task_id": 215,
+    "center_coordinate": [
+      32.21488273,
+      101.59272673
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 52565,
+    "due_time": 66323,
+    "duration": 193,
+    "sensor_type": 1,
+    "memory_required": 18.411,
+    "priority": 4.0
+  },
+  {
+    "id": 216,
+    "source_task_id": 216,
+    "center_coordinate": [
+      15.00694035,
+      123.56224042
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 65754,
+    "due_time": 79643,
+    "duration": 230,
+    "sensor_type": 1,
+    "memory_required": 57.875,
+    "priority": 1.0
+  },
+  {
+    "id": 217,
+    "source_task_id": 217,
+    "center_coordinate": [
+      51.33983722,
+      75.33507859
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 63200,
+    "due_time": 70020,
+    "duration": 116,
+    "sensor_type": 1,
+    "memory_required": 44.447,
+    "priority": 8.0
+  },
+  {
+    "id": 218,
+    "source_task_id": 218,
+    "center_coordinate": [
+      -30.37754452,
+      -142.08954673
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 77711,
+    "due_time": 84662,
+    "duration": 153,
+    "sensor_type": 1,
+    "memory_required": 26.032,
+    "priority": 8.0
+  },
+  {
+    "id": 219,
+    "source_task_id": 219,
+    "center_coordinate": [
+      26.19460595,
+      117.05672315
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 4690,
+    "due_time": 18972,
+    "duration": 190,
+    "sensor_type": 1,
+    "memory_required": 24.821,
+    "priority": 4.0
+  },
+  {
+    "id": 220,
+    "source_task_id": 220,
+    "center_coordinate": [
+      51.51999457,
+      84.48977666
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 49290,
+    "due_time": 60102,
+    "duration": 227,
+    "sensor_type": 1,
+    "memory_required": 49.831,
+    "priority": 9.0
+  },
+  {
+    "id": 221,
+    "source_task_id": 221,
+    "center_coordinate": [
+      24.50989908,
+      12.15416222
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 73304,
+    "due_time": 84247,
+    "duration": 113,
+    "sensor_type": 1,
+    "memory_required": 32.17,
+    "priority": 3.0
+  },
+  {
+    "id": 222,
+    "source_task_id": 222,
+    "center_coordinate": [
+      32.63465841,
+      90.07113654
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 31933,
+    "due_time": 50207,
+    "duration": 150,
+    "sensor_type": 1,
+    "memory_required": 28.561,
+    "priority": 5.0
+  },
+  {
+    "id": 223,
+    "source_task_id": 223,
+    "center_coordinate": [
+      50.16205602,
+      121.62429644
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 59649,
+    "due_time": 63654,
+    "duration": 187,
+    "sensor_type": 1,
+    "memory_required": 41.73,
+    "priority": 6.0
+  },
+  {
+    "id": 224,
+    "source_task_id": 224,
+    "center_coordinate": [
+      25.51804455,
+      132.7745077
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 56498,
+    "due_time": 60634,
+    "duration": 224,
+    "sensor_type": 1,
+    "memory_required": 29.416,
+    "priority": 6.0
+  },
+  {
+    "id": 225,
+    "source_task_id": 225,
+    "center_coordinate": [
+      37.7090143,
+      81.13096667
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 38674,
+    "due_time": 50141,
+    "duration": 110,
+    "sensor_type": 1,
+    "memory_required": 23.029,
+    "priority": 7.0
+  },
+  {
+    "id": 226,
+    "source_task_id": 226,
+    "center_coordinate": [
+      -29.17492745,
+      -113.45551524
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 1928,
+    "due_time": 13526,
+    "duration": 147,
+    "sensor_type": 1,
+    "memory_required": 49.482,
+    "priority": 7.0
+  },
+  {
+    "id": 227,
+    "source_task_id": 227,
+    "center_coordinate": [
+      15.98636638,
+      88.67009302
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 38487,
+    "due_time": 50216,
+    "duration": 184,
+    "sensor_type": 1,
+    "memory_required": 42.532,
+    "priority": 3.0
+  },
+  {
+    "id": 228,
+    "source_task_id": 228,
+    "center_coordinate": [
+      21.9751285,
+      108.84374529
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 15482,
+    "due_time": 34542,
+    "duration": 221,
+    "sensor_type": 1,
+    "memory_required": 17.201,
+    "priority": 2.0
+  },
+  {
+    "id": 229,
+    "source_task_id": 229,
+    "center_coordinate": [
+      26.67828237,
+      40.39064712
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 12242,
+    "due_time": 17033,
+    "duration": 107,
+    "sensor_type": 1,
+    "memory_required": 33.478,
+    "priority": 10.0
+  },
+  {
+    "id": 230,
+    "source_task_id": 230,
+    "center_coordinate": [
+      16.16618396,
+      74.8033751
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 52344,
+    "due_time": 57266,
+    "duration": 144,
+    "sensor_type": 1,
+    "memory_required": 16.983,
+    "priority": 3.0
+  },
+  {
+    "id": 231,
+    "source_task_id": 231,
+    "center_coordinate": [
+      23.36440876,
+      92.95823813
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 7519,
+    "due_time": 19772,
+    "duration": 181,
+    "sensor_type": 1,
+    "memory_required": 23.583,
+    "priority": 10.0
+  },
+  {
+    "id": 232,
+    "source_task_id": 232,
+    "center_coordinate": [
+      66.61944159,
+      158.20094753
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 19654,
+    "due_time": 32038,
+    "duration": 218,
+    "sensor_type": 1,
+    "memory_required": 46.599,
+    "priority": 1.0
+  },
+  {
+    "id": 233,
+    "source_task_id": 233,
+    "center_coordinate": [
+      34.1142438,
+      111.78813739
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 29617,
+    "due_time": 42132,
+    "duration": 104,
+    "sensor_type": 1,
+    "memory_required": 63.265,
+    "priority": 1.0
+  },
+  {
+    "id": 234,
+    "source_task_id": 234,
+    "center_coordinate": [
+      -0.22736467,
+      92.72258259
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 13861,
+    "due_time": 33707,
+    "duration": 141,
+    "sensor_type": 1,
+    "memory_required": 58.713,
+    "priority": 7.0
+  },
+  {
+    "id": 235,
+    "source_task_id": 235,
+    "center_coordinate": [
+      18.6447637,
+      128.88533634
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 53143,
+    "due_time": 58720,
+    "duration": 178,
+    "sensor_type": 1,
+    "memory_required": 54.67,
+    "priority": 9.0
+  },
+  {
+    "id": 236,
+    "source_task_id": 236,
+    "center_coordinate": [
+      52.39131554,
+      99.22833192
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 75638,
+    "due_time": 81346,
+    "duration": 215,
+    "sensor_type": 1,
+    "memory_required": 53.007,
+    "priority": 3.0
+  },
+  {
+    "id": 237,
+    "source_task_id": 237,
+    "center_coordinate": [
+      56.83713171,
+      -151.61726136
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 20393,
+    "due_time": 33432,
+    "duration": 101,
+    "sensor_type": 1,
+    "memory_required": 53.781,
+    "priority": 1.0
+  },
+  {
+    "id": 238,
+    "source_task_id": 238,
+    "center_coordinate": [
+      29.68689978,
+      81.02891475
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 31959,
+    "due_time": 45129,
+    "duration": 138,
+    "sensor_type": 1,
+    "memory_required": 23.749,
+    "priority": 6.0
+  },
+  {
+    "id": 239,
+    "source_task_id": 239,
+    "center_coordinate": [
+      48.33954531,
+      117.41381601
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 26574,
+    "due_time": 39875,
+    "duration": 175,
+    "sensor_type": 1,
+    "memory_required": 21.785,
+    "priority": 5.0
+  },
+  {
+    "id": 240,
+    "source_task_id": 240,
+    "center_coordinate": [
+      62.94327376,
+      -135.82486176
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 26217,
+    "due_time": 46849,
+    "duration": 212,
+    "sensor_type": 1,
+    "memory_required": 19.236,
+    "priority": 4.0
+  },
+  {
+    "id": 241,
+    "source_task_id": 241,
+    "center_coordinate": [
+      30.08297226,
+      116.0484865
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 35775,
+    "due_time": 42138,
+    "duration": 98,
+    "sensor_type": 1,
+    "memory_required": 26.381,
+    "priority": 5.0
+  },
+  {
+    "id": 242,
+    "source_task_id": 242,
+    "center_coordinate": [
+      21.11175984,
+      95.19047355
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 44190,
+    "due_time": 57884,
+    "duration": 135,
+    "sensor_type": 1,
+    "memory_required": 34.254,
+    "priority": 4.0
+  },
+  {
+    "id": 243,
+    "source_task_id": 243,
+    "center_coordinate": [
+      6.01980775,
+      130.64651573
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 28886,
+    "due_time": 42711,
+    "duration": 172,
+    "sensor_type": 1,
+    "memory_required": 68.59,
+    "priority": 6.0
+  },
+  {
+    "id": 244,
+    "source_task_id": 244,
+    "center_coordinate": [
+      5.67605461,
+      96.89176961
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 27491,
+    "due_time": 41447,
+    "duration": 209,
+    "sensor_type": 1,
+    "memory_required": 45.814,
+    "priority": 5.0
+  },
+  {
+    "id": 245,
+    "source_task_id": 245,
+    "center_coordinate": [
+      19.73329434,
+      0.06046535
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 33850,
+    "due_time": 47937,
+    "duration": 95,
+    "sensor_type": 1,
+    "memory_required": 17.766,
+    "priority": 6.0
+  },
+  {
+    "id": 246,
+    "source_task_id": 246,
+    "center_coordinate": [
+      43.87487011,
+      84.12676483
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 57647,
+    "due_time": 79065,
+    "duration": 132,
+    "sensor_type": 1,
+    "memory_required": 68.092,
+    "priority": 7.0
+  },
+  {
+    "id": 247,
+    "source_task_id": 247,
+    "center_coordinate": [
+      43.89808518,
+      76.41158283
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 12823,
+    "due_time": 19972,
+    "duration": 169,
+    "sensor_type": 1,
+    "memory_required": 21.933,
+    "priority": 7.0
+  },
+  {
+    "id": 248,
+    "source_task_id": 248,
+    "center_coordinate": [
+      -16.08487691,
+      57.19408719
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 47560,
+    "due_time": 58439,
+    "duration": 206,
+    "sensor_type": 1,
+    "memory_required": 39.883,
+    "priority": 1.0
+  },
+  {
+    "id": 249,
+    "source_task_id": 249,
+    "center_coordinate": [
+      35.56537329,
+      83.6061607
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 36725,
+    "due_time": 47735,
+    "duration": 92,
+    "sensor_type": 1,
+    "memory_required": 75.298,
+    "priority": 10.0
+  },
+  {
+    "id": 250,
+    "source_task_id": 250,
+    "center_coordinate": [
+      17.2211641,
+      76.60029228
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 25804,
+    "due_time": 36945,
+    "duration": 129,
+    "sensor_type": 1,
+    "memory_required": 70.083,
+    "priority": 10.0
+  },
+  {
+    "id": 251,
+    "source_task_id": 251,
+    "center_coordinate": [
+      51.53637693,
+      117.51759919
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 30368,
+    "due_time": 41640,
+    "duration": 166,
+    "sensor_type": 1,
+    "memory_required": 20.197,
+    "priority": 10.0
+  },
+  {
+    "id": 252,
+    "source_task_id": 252,
+    "center_coordinate": [
+      12.56530313,
+      100.17565366
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 51763,
+    "due_time": 70366,
+    "duration": 203,
+    "sensor_type": 1,
+    "memory_required": 59.82,
+    "priority": 1.0
+  },
+  {
+    "id": 253,
+    "source_task_id": 253,
+    "center_coordinate": [
+      62.23073463,
+      -132.42526144
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 57872,
+    "due_time": 62206,
+    "duration": 240,
+    "sensor_type": 1,
+    "memory_required": 50.873,
+    "priority": 1.0
+  },
+  {
+    "id": 254,
+    "source_task_id": 254,
+    "center_coordinate": [
+      29.52385176,
+      76.64616913
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 47184,
+    "due_time": 58849,
+    "duration": 126,
+    "sensor_type": 1,
+    "memory_required": 27.64,
+    "priority": 3.0
+  },
+  {
+    "id": 255,
+    "source_task_id": 255,
+    "center_coordinate": [
+      27.39277137,
+      106.64325505
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 29751,
+    "due_time": 41547,
+    "duration": 163,
+    "sensor_type": 1,
+    "memory_required": 72.951,
+    "priority": 9.0
+  },
+  {
+    "id": 256,
+    "source_task_id": 256,
+    "center_coordinate": [
+      4.52047729,
+      -94.83193845
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 61317,
+    "due_time": 73244,
+    "duration": 200,
+    "sensor_type": 1,
+    "memory_required": 18.26,
+    "priority": 9.0
+  },
+  {
+    "id": 257,
+    "source_task_id": 257,
+    "center_coordinate": [
+      45.63327875,
+      132.01147266
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 53771,
+    "due_time": 65829,
+    "duration": 237,
+    "sensor_type": 1,
+    "memory_required": 31.098,
+    "priority": 7.0
+  },
+  {
+    "id": 258,
+    "source_task_id": 258,
+    "center_coordinate": [
+      39.19302464,
+      102.88887107
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 61600,
+    "due_time": 80989,
+    "duration": 123,
+    "sensor_type": 1,
+    "memory_required": 67.552,
+    "priority": 5.0
+  },
+  {
+    "id": 259,
+    "source_task_id": 259,
+    "center_coordinate": [
+      3.44129695,
+      -0.99349585
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 62498,
+    "due_time": 67618,
+    "duration": 160,
+    "sensor_type": 1,
+    "memory_required": 42.903,
+    "priority": 9.0
+  },
+  {
+    "id": 260,
+    "source_task_id": 260,
+    "center_coordinate": [
+      48.87181803,
+      129.44695112
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 31113,
+    "due_time": 43564,
+    "duration": 197,
+    "sensor_type": 1,
+    "memory_required": 35.622,
+    "priority": 10.0
+  },
+  {
+    "id": 261,
+    "source_task_id": 261,
+    "center_coordinate": [
+      57.21786966,
+      12.38919638
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 71864,
+    "due_time": 84446,
+    "duration": 234,
+    "sensor_type": 1,
+    "memory_required": 30.217,
+    "priority": 4.0
+  },
+  {
+    "id": 262,
+    "source_task_id": 262,
+    "center_coordinate": [
+      14.21327546,
+      105.90968098
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 30664,
+    "due_time": 43377,
+    "duration": 120,
+    "sensor_type": 1,
+    "memory_required": 45.05,
+    "priority": 3.0
+  },
+  {
+    "id": 263,
+    "source_task_id": 263,
+    "center_coordinate": [
+      28.24673713,
+      117.28828237
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 41057,
+    "due_time": 53901,
+    "duration": 157,
+    "sensor_type": 1,
+    "memory_required": 23.573,
+    "priority": 10.0
+  },
+  {
+    "id": 264,
+    "source_task_id": 264,
+    "center_coordinate": [
+      63.80886086,
+      22.69401673
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 66225,
+    "due_time": 86400,
+    "duration": 194,
+    "sensor_type": 1,
+    "memory_required": 23.92,
+    "priority": 10.0
+  },
+  {
+    "id": 265,
+    "source_task_id": 265,
+    "center_coordinate": [
+      34.01284121,
+      78.33887022
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 43929,
+    "due_time": 49835,
+    "duration": 231,
+    "sensor_type": 1,
+    "memory_required": 40.141,
+    "priority": 8.0
+  },
+  {
+    "id": 266,
+    "source_task_id": 266,
+    "center_coordinate": [
+      25.5864904,
+      120.50976191
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 56063,
+    "due_time": 69300,
+    "duration": 117,
+    "sensor_type": 1,
+    "memory_required": 34.653,
+    "priority": 1.0
+  },
+  {
+    "id": 267,
+    "source_task_id": 267,
+    "center_coordinate": [
+      19.20848877,
+      -3.24024074
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 0,
+    "due_time": 13368,
+    "duration": 154,
+    "sensor_type": 1,
+    "memory_required": 34.279,
+    "priority": 4.0
+  },
+  {
+    "id": 268,
+    "source_task_id": 268,
+    "center_coordinate": [
+      18.2152088,
+      80.26658501
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 60695,
+    "due_time": 74194,
+    "duration": 191,
+    "sensor_type": 1,
+    "memory_required": 54.203,
+    "priority": 4.0
+  },
+  {
+    "id": 269,
+    "source_task_id": 269,
+    "center_coordinate": [
+      7.12394319,
+      79.23043266
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 55361,
+    "due_time": 68991,
+    "duration": 228,
+    "sensor_type": 1,
+    "memory_required": 55.791,
+    "priority": 2.0
+  },
+  {
+    "id": 270,
+    "source_task_id": 270,
+    "center_coordinate": [
+      42.91747671,
+      83.19166016
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 52225,
+    "due_time": 58786,
+    "duration": 114,
+    "sensor_type": 1,
+    "memory_required": 43.721,
+    "priority": 10.0
+  },
+  {
+    "id": 271,
+    "source_task_id": 271,
+    "center_coordinate": [
+      19.54646383,
+      122.93307858
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 50507,
+    "due_time": 57199,
+    "duration": 151,
+    "sensor_type": 1,
+    "memory_required": 53.497,
+    "priority": 8.0
+  },
+  {
+    "id": 272,
+    "source_task_id": 272,
+    "center_coordinate": [
+      62.5004385,
+      52.51951064
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 3328,
+    "due_time": 17351,
+    "duration": 188,
+    "sensor_type": 1,
+    "memory_required": 31.071,
+    "priority": 1.0
+  },
+  {
+    "id": 273,
+    "source_task_id": 273,
+    "center_coordinate": [
+      19.32630405,
+      114.71444663
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 63843,
+    "due_time": 77997,
+    "duration": 225,
+    "sensor_type": 1,
+    "memory_required": 31.381,
+    "priority": 10.0
+  },
+  {
+    "id": 274,
+    "source_task_id": 274,
+    "center_coordinate": [
+      7.72093879,
+      105.9853963
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 64472,
+    "due_time": 78757,
+    "duration": 111,
+    "sensor_type": 1,
+    "memory_required": 31.553,
+    "priority": 2.0
+  },
+  {
+    "id": 275,
+    "source_task_id": 275,
+    "center_coordinate": [
+      5.85898093,
+      -158.20599025
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 12550,
+    "due_time": 30565,
+    "duration": 148,
+    "sensor_type": 1,
+    "memory_required": 54.092,
+    "priority": 5.0
+  },
+  {
+    "id": 276,
+    "source_task_id": 276,
+    "center_coordinate": [
+      40.39173368,
+      78.54927516
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 47530,
+    "due_time": 51276,
+    "duration": 185,
+    "sensor_type": 1,
+    "memory_required": 19.171,
+    "priority": 10.0
+  },
+  {
+    "id": 277,
+    "source_task_id": 277,
+    "center_coordinate": [
+      9.86098012,
+      107.77262253
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 28765,
+    "due_time": 32642,
+    "duration": 222,
+    "sensor_type": 1,
+    "memory_required": 66.684,
+    "priority": 1.0
+  },
+  {
+    "id": 278,
+    "source_task_id": 278,
+    "center_coordinate": [
+      0.43040282,
+      -67.7451091
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 18546,
+    "due_time": 29754,
+    "duration": 108,
+    "sensor_type": 1,
+    "memory_required": 15.676,
+    "priority": 8.0
+  },
+  {
+    "id": 279,
+    "source_task_id": 279,
+    "center_coordinate": [
+      20.05344019,
+      89.0496782
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 48712,
+    "due_time": 60051,
+    "duration": 145,
+    "sensor_type": 1,
+    "memory_required": 62.178,
+    "priority": 7.0
+  },
+  {
+    "id": 280,
+    "source_task_id": 280,
+    "center_coordinate": [
+      15.02070065,
+      -108.1318393
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 26685,
+    "due_time": 38155,
+    "duration": 182,
+    "sensor_type": 1,
+    "memory_required": 47.913,
+    "priority": 4.0
+  },
+  {
+    "id": 281,
+    "source_task_id": 281,
+    "center_coordinate": [
+      13.35422208,
+      94.47542523
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 38678,
+    "due_time": 57479,
+    "duration": 219,
+    "sensor_type": 1,
+    "memory_required": 20.041,
+    "priority": 3.0
+  },
+  {
+    "id": 282,
+    "source_task_id": 282,
+    "center_coordinate": [
+      21.56080827,
+      106.96235005
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 36628,
+    "due_time": 41160,
+    "duration": 105,
+    "sensor_type": 1,
+    "memory_required": 56.316,
+    "priority": 10.0
+  },
+  {
+    "id": 283,
+    "source_task_id": 283,
+    "center_coordinate": [
+      -23.65060295,
+      14.78782968
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 30145,
+    "due_time": 34808,
+    "duration": 142,
+    "sensor_type": 1,
+    "memory_required": 38.941,
+    "priority": 3.0
+  },
+  {
+    "id": 284,
+    "source_task_id": 284,
+    "center_coordinate": [
+      52.76797391,
+      85.18019624
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 64539,
+    "due_time": 76533,
+    "duration": 179,
+    "sensor_type": 1,
+    "memory_required": 65.597,
+    "priority": 2.0
+  },
+  {
+    "id": 285,
+    "source_task_id": 285,
+    "center_coordinate": [
+      51.98934975,
+      116.3525682
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 43390,
+    "due_time": 55515,
+    "duration": 216,
+    "sensor_type": 1,
+    "memory_required": 48.068,
+    "priority": 7.0
+  },
+  {
+    "id": 286,
+    "source_task_id": 286,
+    "center_coordinate": [
+      -42.77251639,
+      135.90961709
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 35910,
+    "due_time": 48166,
+    "duration": 102,
+    "sensor_type": 1,
+    "memory_required": 56.458,
+    "priority": 7.0
+  },
+  {
+    "id": 287,
+    "source_task_id": 287,
+    "center_coordinate": [
+      14.57748274,
+      85.32565569
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 11473,
+    "due_time": 31060,
+    "duration": 139,
+    "sensor_type": 1,
+    "memory_required": 20.165,
+    "priority": 7.0
+  },
+  {
+    "id": 288,
+    "source_task_id": 288,
+    "center_coordinate": [
+      10.02600438,
+      94.26494831
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 37386,
+    "due_time": 42704,
+    "duration": 176,
+    "sensor_type": 1,
+    "memory_required": 24.141,
+    "priority": 3.0
+  },
+  {
+    "id": 289,
+    "source_task_id": 289,
+    "center_coordinate": [
+      7.88546284,
+      125.73181045
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 30885,
+    "due_time": 36334,
+    "duration": 213,
+    "sensor_type": 1,
+    "memory_required": 24.42,
+    "priority": 6.0
+  },
+  {
+    "id": 290,
+    "source_task_id": 290,
+    "center_coordinate": [
+      27.59533144,
+      97.61173616
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 59290,
+    "due_time": 72070,
+    "duration": 99,
+    "sensor_type": 1,
+    "memory_required": 18.467,
+    "priority": 7.0
+  },
+  {
+    "id": 291,
+    "source_task_id": 291,
+    "center_coordinate": [
+      17.56089371,
+      159.2182067
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 44852,
+    "due_time": 57763,
+    "duration": 136,
+    "sensor_type": 1,
+    "memory_required": 44.895,
+    "priority": 5.0
+  },
+  {
+    "id": 292,
+    "source_task_id": 292,
+    "center_coordinate": [
+      29.66399874,
+      89.82979474
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 50029,
+    "due_time": 63071,
+    "duration": 173,
+    "sensor_type": 1,
+    "memory_required": 31.125,
+    "priority": 5.0
+  },
+  {
+    "id": 293,
+    "source_task_id": 293,
+    "center_coordinate": [
+      10.61495411,
+      96.22413774
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 47018,
+    "due_time": 67391,
+    "duration": 210,
+    "sensor_type": 1,
+    "memory_required": 65.593,
+    "priority": 8.0
+  },
+  {
+    "id": 294,
+    "source_task_id": 294,
+    "center_coordinate": [
+      -46.53150586,
+      -137.93107818
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 56874,
+    "due_time": 62978,
+    "duration": 96,
+    "sensor_type": 1,
+    "memory_required": 19.461,
+    "priority": 8.0
+  },
+  {
+    "id": 295,
+    "source_task_id": 295,
+    "center_coordinate": [
+      27.16264594,
+      96.04954957
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 37608,
+    "due_time": 51043,
+    "duration": 133,
+    "sensor_type": 1,
+    "memory_required": 47.61,
+    "priority": 2.0
+  },
+  {
+    "id": 296,
+    "source_task_id": 296,
+    "center_coordinate": [
+      24.55966964,
+      118.7936237
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 38303,
+    "due_time": 51869,
+    "duration": 170,
+    "sensor_type": 1,
+    "memory_required": 19.946,
+    "priority": 3.0
+  },
+  {
+    "id": 297,
+    "source_task_id": 297,
+    "center_coordinate": [
+      23.56084375,
+      93.94475776
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 10205,
+    "due_time": 23902,
+    "duration": 207,
+    "sensor_type": 1,
+    "memory_required": 47.696,
+    "priority": 2.0
+  },
+  {
+    "id": 298,
+    "source_task_id": 298,
+    "center_coordinate": [
+      38.8884378,
+      103.03021095
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 39693,
+    "due_time": 53521,
+    "duration": 93,
+    "sensor_type": 1,
+    "memory_required": 31.294,
+    "priority": 4.0
+  },
+  {
+    "id": 299,
+    "source_task_id": 299,
+    "center_coordinate": [
+      -29.56481125,
+      38.1112091
+    ],
+    "area_radius_deg": 0.5,
+    "release_time": 57534,
+    "due_time": 78693,
+    "duration": 130,
+    "sensor_type": 1,
+    "memory_required": 41.967,
+    "priority": 3.0
+  }
+]

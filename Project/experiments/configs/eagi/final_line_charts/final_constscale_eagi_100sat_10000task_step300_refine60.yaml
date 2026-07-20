@@ -1,0 +1,29 @@
+name: final_constscale_eagi_100sat_10000task_step300_refine60
+
+inputs:
+  constellation: data/benchmark/EAGI/constellation_100.json
+  taskset: data/benchmark/EAGI/taskset_10000_balanced_realistic.json
+
+run:
+  algorithms:
+    - eagi_coverage_greedy
+  output: outputs/experiments
+  horizon_s: 86400
+  scan_step_s: 300
+
+attitude:
+  max_off_nadir_deg: 30.0
+  max_slew_rate_deg_s: 1.0
+  settling_time_s: 0.0
+  initial_slew_from_nadir: false
+
+fulfillments:
+  max_per_pair: 3
+  limit_per_pair: false
+
+eagi:
+  backend: simple
+  resolution_deg: 2.0
+  task_neighbor_radius: 0
+  candidate_refinement_step_s: 60
+  candidate_refinement_window_s: 150

@@ -1,0 +1,996 @@
+{
+  "orbits": [
+    {
+      "id": 0,
+      "eccentricity": 0.0001,
+      "semi_major_axis": 7078000.0,
+      "inclination": 98.0,
+      "argument_of_perigee": 0.0,
+      "right_ascension_of_the_ascending_node": 60.0
+    },
+    {
+      "id": 1,
+      "eccentricity": 0.0001,
+      "semi_major_axis": 7078000.0,
+      "inclination": 98.0,
+      "argument_of_perigee": 0.0,
+      "right_ascension_of_the_ascending_node": 96.0
+    },
+    {
+      "id": 2,
+      "eccentricity": 0.0001,
+      "semi_major_axis": 7078000.0,
+      "inclination": 98.0,
+      "argument_of_perigee": 0.0,
+      "right_ascension_of_the_ascending_node": 132.0
+    },
+    {
+      "id": 3,
+      "eccentricity": 0.0001,
+      "semi_major_axis": 7078000.0,
+      "inclination": 98.0,
+      "argument_of_perigee": 0.0,
+      "right_ascension_of_the_ascending_node": 168.0
+    },
+    {
+      "id": 4,
+      "eccentricity": 0.0001,
+      "semi_major_axis": 7078000.0,
+      "inclination": 98.0,
+      "argument_of_perigee": 0.0,
+      "right_ascension_of_the_ascending_node": 204.0
+    },
+    {
+      "id": 5,
+      "eccentricity": 0.0001,
+      "semi_major_axis": 7078000.0,
+      "inclination": 98.0,
+      "argument_of_perigee": 0.0,
+      "right_ascension_of_the_ascending_node": 240.0
+    },
+    {
+      "id": 6,
+      "eccentricity": 0.0001,
+      "semi_major_axis": 7078000.0,
+      "inclination": 98.0,
+      "argument_of_perigee": 0.0,
+      "right_ascension_of_the_ascending_node": 276.0
+    },
+    {
+      "id": 7,
+      "eccentricity": 0.0001,
+      "semi_major_axis": 7078000.0,
+      "inclination": 98.0,
+      "argument_of_perigee": 0.0,
+      "right_ascension_of_the_ascending_node": 312.0
+    },
+    {
+      "id": 8,
+      "eccentricity": 0.0001,
+      "semi_major_axis": 7078000.0,
+      "inclination": 98.0,
+      "argument_of_perigee": 0.0,
+      "right_ascension_of_the_ascending_node": 348.0
+    },
+    {
+      "id": 9,
+      "eccentricity": 0.0001,
+      "semi_major_axis": 7078000.0,
+      "inclination": 98.0,
+      "argument_of_perigee": 0.0,
+      "right_ascension_of_the_ascending_node": 24.0
+    }
+  ],
+  "satellites": [
+    {
+      "inertia": [
+        137.27752685546875,
+        0.0,
+        0.0,
+        0.0,
+        106.00981903076172,
+        0.0,
+        0.0,
+        0.0,
+        156.07989501953125
+      ],
+      "mass": 80.8569817182151,
+      "center_of_mass": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "orbit": 0,
+      "solar_panel": {
+        "direction": [
+          0.44852333410124856,
+          0.5380760589753647,
+          0.7136532586096974
+        ],
+        "area": 0.40888931149171437,
+        "efficiency": 0.38924905749601846
+      },
+      "sensor": {
+        "enabled": true,
+        "half_field_of_view": 0.35,
+        "power": 3.842330795131877,
+        "type": 1
+      },
+      "battery": {
+        "capacity": 19823.33150888212,
+        "percentage": 0.2327879825093457
+      },
+      "reaction_wheels": [
+        {
+          "rw_type": "Honeywell_HR12",
+          "rw_direction": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "max_momentum": 12.0,
+          "rw_speed_init": 595.0707744352588,
+          "power": 6.520029882811038,
+          "efficiency": 0.5203787465776185
+        },
+        {
+          "rw_type": "Honeywell_HR12",
+          "rw_direction": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "max_momentum": 12.0,
+          "rw_speed_init": 556.5906185774438,
+          "power": 5.953282020756437,
+          "efficiency": 0.5770903325189787
+        },
+        {
+          "rw_type": "Honeywell_HR12",
+          "rw_direction": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "max_momentum": 12.0,
+          "rw_speed_init": 749.4283539120779,
+          "power": 6.352140247531877,
+          "efficiency": 0.5555794100571869
+        }
+      ],
+      "mrp_control": {
+        "k": 57.89371517319791,
+        "ki": 0.0021785393666252507,
+        "p": 125.82182273921806,
+        "integral_limit": 0.003409196778696125
+      },
+      "true_anomaly": 0.0,
+      "mrp_attitude_bn": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": 0,
+      "memory_capacity": 500000.0
+    },
+    {
+      "inertia": [
+        137.27752685546875,
+        0.0,
+        0.0,
+        0.0,
+        106.00981903076172,
+        0.0,
+        0.0,
+        0.0,
+        156.07989501953125
+      ],
+      "mass": 80.8569817182151,
+      "center_of_mass": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "orbit": 1,
+      "solar_panel": {
+        "direction": [
+          0.44852333410124856,
+          0.5380760589753647,
+          0.7136532586096974
+        ],
+        "area": 0.40888931149171437,
+        "efficiency": 0.38924905749601846
+      },
+      "sensor": {
+        "enabled": true,
+        "half_field_of_view": 0.35,
+        "power": 3.842330795131877,
+        "type": 1
+      },
+      "battery": {
+        "capacity": 19823.33150888212,
+        "percentage": 0.2327879825093457
+      },
+      "reaction_wheels": [
+        {
+          "rw_type": "Honeywell_HR12",
+          "rw_direction": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "max_momentum": 12.0,
+          "rw_speed_init": 595.0707744352588,
+          "power": 6.520029882811038,
+          "efficiency": 0.5203787465776185
+        },
+        {
+          "rw_type": "Honeywell_HR12",
+          "rw_direction": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "max_momentum": 12.0,
+          "rw_speed_init": 556.5906185774438,
+          "power": 5.953282020756437,
+          "efficiency": 0.5770903325189787
+        },
+        {
+          "rw_type": "Honeywell_HR12",
+          "rw_direction": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "max_momentum": 12.0,
+          "rw_speed_init": 749.4283539120779,
+          "power": 6.352140247531877,
+          "efficiency": 0.5555794100571869
+        }
+      ],
+      "mrp_control": {
+        "k": 57.89371517319791,
+        "ki": 0.0021785393666252507,
+        "p": 125.82182273921806,
+        "integral_limit": 0.003409196778696125
+      },
+      "true_anomaly": 36.0,
+      "mrp_attitude_bn": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": 1,
+      "memory_capacity": 500000.0
+    },
+    {
+      "inertia": [
+        137.27752685546875,
+        0.0,
+        0.0,
+        0.0,
+        106.00981903076172,
+        0.0,
+        0.0,
+        0.0,
+        156.07989501953125
+      ],
+      "mass": 80.8569817182151,
+      "center_of_mass": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "orbit": 2,
+      "solar_panel": {
+        "direction": [
+          0.44852333410124856,
+          0.5380760589753647,
+          0.7136532586096974
+        ],
+        "area": 0.40888931149171437,
+        "efficiency": 0.38924905749601846
+      },
+      "sensor": {
+        "enabled": true,
+        "half_field_of_view": 0.35,
+        "power": 3.842330795131877,
+        "type": 1
+      },
+      "battery": {
+        "capacity": 19823.33150888212,
+        "percentage": 0.2327879825093457
+      },
+      "reaction_wheels": [
+        {
+          "rw_type": "Honeywell_HR12",
+          "rw_direction": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "max_momentum": 12.0,
+          "rw_speed_init": 595.0707744352588,
+          "power": 6.520029882811038,
+          "efficiency": 0.5203787465776185
+        },
+        {
+          "rw_type": "Honeywell_HR12",
+          "rw_direction": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "max_momentum": 12.0,
+          "rw_speed_init": 556.5906185774438,
+          "power": 5.953282020756437,
+          "efficiency": 0.5770903325189787
+        },
+        {
+          "rw_type": "Honeywell_HR12",
+          "rw_direction": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "max_momentum": 12.0,
+          "rw_speed_init": 749.4283539120779,
+          "power": 6.352140247531877,
+          "efficiency": 0.5555794100571869
+        }
+      ],
+      "mrp_control": {
+        "k": 57.89371517319791,
+        "ki": 0.0021785393666252507,
+        "p": 125.82182273921806,
+        "integral_limit": 0.003409196778696125
+      },
+      "true_anomaly": 72.0,
+      "mrp_attitude_bn": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": 2,
+      "memory_capacity": 500000.0
+    },
+    {
+      "inertia": [
+        137.27752685546875,
+        0.0,
+        0.0,
+        0.0,
+        106.00981903076172,
+        0.0,
+        0.0,
+        0.0,
+        156.07989501953125
+      ],
+      "mass": 80.8569817182151,
+      "center_of_mass": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "orbit": 3,
+      "solar_panel": {
+        "direction": [
+          0.44852333410124856,
+          0.5380760589753647,
+          0.7136532586096974
+        ],
+        "area": 0.40888931149171437,
+        "efficiency": 0.38924905749601846
+      },
+      "sensor": {
+        "enabled": true,
+        "half_field_of_view": 0.35,
+        "power": 3.842330795131877,
+        "type": 1
+      },
+      "battery": {
+        "capacity": 19823.33150888212,
+        "percentage": 0.2327879825093457
+      },
+      "reaction_wheels": [
+        {
+          "rw_type": "Honeywell_HR12",
+          "rw_direction": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "max_momentum": 12.0,
+          "rw_speed_init": 595.0707744352588,
+          "power": 6.520029882811038,
+          "efficiency": 0.5203787465776185
+        },
+        {
+          "rw_type": "Honeywell_HR12",
+          "rw_direction": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "max_momentum": 12.0,
+          "rw_speed_init": 556.5906185774438,
+          "power": 5.953282020756437,
+          "efficiency": 0.5770903325189787
+        },
+        {
+          "rw_type": "Honeywell_HR12",
+          "rw_direction": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "max_momentum": 12.0,
+          "rw_speed_init": 749.4283539120779,
+          "power": 6.352140247531877,
+          "efficiency": 0.5555794100571869
+        }
+      ],
+      "mrp_control": {
+        "k": 57.89371517319791,
+        "ki": 0.0021785393666252507,
+        "p": 125.82182273921806,
+        "integral_limit": 0.003409196778696125
+      },
+      "true_anomaly": 108.0,
+      "mrp_attitude_bn": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": 3,
+      "memory_capacity": 500000.0
+    },
+    {
+      "inertia": [
+        137.27752685546875,
+        0.0,
+        0.0,
+        0.0,
+        106.00981903076172,
+        0.0,
+        0.0,
+        0.0,
+        156.07989501953125
+      ],
+      "mass": 80.8569817182151,
+      "center_of_mass": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "orbit": 4,
+      "solar_panel": {
+        "direction": [
+          0.44852333410124856,
+          0.5380760589753647,
+          0.7136532586096974
+        ],
+        "area": 0.40888931149171437,
+        "efficiency": 0.38924905749601846
+      },
+      "sensor": {
+        "enabled": true,
+        "half_field_of_view": 0.35,
+        "power": 3.842330795131877,
+        "type": 1
+      },
+      "battery": {
+        "capacity": 19823.33150888212,
+        "percentage": 0.2327879825093457
+      },
+      "reaction_wheels": [
+        {
+          "rw_type": "Honeywell_HR12",
+          "rw_direction": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "max_momentum": 12.0,
+          "rw_speed_init": 595.0707744352588,
+          "power": 6.520029882811038,
+          "efficiency": 0.5203787465776185
+        },
+        {
+          "rw_type": "Honeywell_HR12",
+          "rw_direction": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "max_momentum": 12.0,
+          "rw_speed_init": 556.5906185774438,
+          "power": 5.953282020756437,
+          "efficiency": 0.5770903325189787
+        },
+        {
+          "rw_type": "Honeywell_HR12",
+          "rw_direction": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "max_momentum": 12.0,
+          "rw_speed_init": 749.4283539120779,
+          "power": 6.352140247531877,
+          "efficiency": 0.5555794100571869
+        }
+      ],
+      "mrp_control": {
+        "k": 57.89371517319791,
+        "ki": 0.0021785393666252507,
+        "p": 125.82182273921806,
+        "integral_limit": 0.003409196778696125
+      },
+      "true_anomaly": 144.0,
+      "mrp_attitude_bn": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": 4,
+      "memory_capacity": 500000.0
+    },
+    {
+      "inertia": [
+        137.27752685546875,
+        0.0,
+        0.0,
+        0.0,
+        106.00981903076172,
+        0.0,
+        0.0,
+        0.0,
+        156.07989501953125
+      ],
+      "mass": 80.8569817182151,
+      "center_of_mass": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "orbit": 5,
+      "solar_panel": {
+        "direction": [
+          0.44852333410124856,
+          0.5380760589753647,
+          0.7136532586096974
+        ],
+        "area": 0.40888931149171437,
+        "efficiency": 0.38924905749601846
+      },
+      "sensor": {
+        "enabled": true,
+        "half_field_of_view": 0.35,
+        "power": 3.842330795131877,
+        "type": 1
+      },
+      "battery": {
+        "capacity": 19823.33150888212,
+        "percentage": 0.2327879825093457
+      },
+      "reaction_wheels": [
+        {
+          "rw_type": "Honeywell_HR12",
+          "rw_direction": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "max_momentum": 12.0,
+          "rw_speed_init": 595.0707744352588,
+          "power": 6.520029882811038,
+          "efficiency": 0.5203787465776185
+        },
+        {
+          "rw_type": "Honeywell_HR12",
+          "rw_direction": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "max_momentum": 12.0,
+          "rw_speed_init": 556.5906185774438,
+          "power": 5.953282020756437,
+          "efficiency": 0.5770903325189787
+        },
+        {
+          "rw_type": "Honeywell_HR12",
+          "rw_direction": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "max_momentum": 12.0,
+          "rw_speed_init": 749.4283539120779,
+          "power": 6.352140247531877,
+          "efficiency": 0.5555794100571869
+        }
+      ],
+      "mrp_control": {
+        "k": 57.89371517319791,
+        "ki": 0.0021785393666252507,
+        "p": 125.82182273921806,
+        "integral_limit": 0.003409196778696125
+      },
+      "true_anomaly": 180.0,
+      "mrp_attitude_bn": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": 5,
+      "memory_capacity": 500000.0
+    },
+    {
+      "inertia": [
+        137.27752685546875,
+        0.0,
+        0.0,
+        0.0,
+        106.00981903076172,
+        0.0,
+        0.0,
+        0.0,
+        156.07989501953125
+      ],
+      "mass": 80.8569817182151,
+      "center_of_mass": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "orbit": 6,
+      "solar_panel": {
+        "direction": [
+          0.44852333410124856,
+          0.5380760589753647,
+          0.7136532586096974
+        ],
+        "area": 0.40888931149171437,
+        "efficiency": 0.38924905749601846
+      },
+      "sensor": {
+        "enabled": true,
+        "half_field_of_view": 0.35,
+        "power": 3.842330795131877,
+        "type": 1
+      },
+      "battery": {
+        "capacity": 19823.33150888212,
+        "percentage": 0.2327879825093457
+      },
+      "reaction_wheels": [
+        {
+          "rw_type": "Honeywell_HR12",
+          "rw_direction": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "max_momentum": 12.0,
+          "rw_speed_init": 595.0707744352588,
+          "power": 6.520029882811038,
+          "efficiency": 0.5203787465776185
+        },
+        {
+          "rw_type": "Honeywell_HR12",
+          "rw_direction": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "max_momentum": 12.0,
+          "rw_speed_init": 556.5906185774438,
+          "power": 5.953282020756437,
+          "efficiency": 0.5770903325189787
+        },
+        {
+          "rw_type": "Honeywell_HR12",
+          "rw_direction": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "max_momentum": 12.0,
+          "rw_speed_init": 749.4283539120779,
+          "power": 6.352140247531877,
+          "efficiency": 0.5555794100571869
+        }
+      ],
+      "mrp_control": {
+        "k": 57.89371517319791,
+        "ki": 0.0021785393666252507,
+        "p": 125.82182273921806,
+        "integral_limit": 0.003409196778696125
+      },
+      "true_anomaly": 216.0,
+      "mrp_attitude_bn": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": 6,
+      "memory_capacity": 500000.0
+    },
+    {
+      "inertia": [
+        137.27752685546875,
+        0.0,
+        0.0,
+        0.0,
+        106.00981903076172,
+        0.0,
+        0.0,
+        0.0,
+        156.07989501953125
+      ],
+      "mass": 80.8569817182151,
+      "center_of_mass": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "orbit": 7,
+      "solar_panel": {
+        "direction": [
+          0.44852333410124856,
+          0.5380760589753647,
+          0.7136532586096974
+        ],
+        "area": 0.40888931149171437,
+        "efficiency": 0.38924905749601846
+      },
+      "sensor": {
+        "enabled": true,
+        "half_field_of_view": 0.35,
+        "power": 3.842330795131877,
+        "type": 1
+      },
+      "battery": {
+        "capacity": 19823.33150888212,
+        "percentage": 0.2327879825093457
+      },
+      "reaction_wheels": [
+        {
+          "rw_type": "Honeywell_HR12",
+          "rw_direction": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "max_momentum": 12.0,
+          "rw_speed_init": 595.0707744352588,
+          "power": 6.520029882811038,
+          "efficiency": 0.5203787465776185
+        },
+        {
+          "rw_type": "Honeywell_HR12",
+          "rw_direction": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "max_momentum": 12.0,
+          "rw_speed_init": 556.5906185774438,
+          "power": 5.953282020756437,
+          "efficiency": 0.5770903325189787
+        },
+        {
+          "rw_type": "Honeywell_HR12",
+          "rw_direction": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "max_momentum": 12.0,
+          "rw_speed_init": 749.4283539120779,
+          "power": 6.352140247531877,
+          "efficiency": 0.5555794100571869
+        }
+      ],
+      "mrp_control": {
+        "k": 57.89371517319791,
+        "ki": 0.0021785393666252507,
+        "p": 125.82182273921806,
+        "integral_limit": 0.003409196778696125
+      },
+      "true_anomaly": 252.0,
+      "mrp_attitude_bn": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": 7,
+      "memory_capacity": 500000.0
+    },
+    {
+      "inertia": [
+        137.27752685546875,
+        0.0,
+        0.0,
+        0.0,
+        106.00981903076172,
+        0.0,
+        0.0,
+        0.0,
+        156.07989501953125
+      ],
+      "mass": 80.8569817182151,
+      "center_of_mass": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "orbit": 8,
+      "solar_panel": {
+        "direction": [
+          0.44852333410124856,
+          0.5380760589753647,
+          0.7136532586096974
+        ],
+        "area": 0.40888931149171437,
+        "efficiency": 0.38924905749601846
+      },
+      "sensor": {
+        "enabled": true,
+        "half_field_of_view": 0.35,
+        "power": 3.842330795131877,
+        "type": 1
+      },
+      "battery": {
+        "capacity": 19823.33150888212,
+        "percentage": 0.2327879825093457
+      },
+      "reaction_wheels": [
+        {
+          "rw_type": "Honeywell_HR12",
+          "rw_direction": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "max_momentum": 12.0,
+          "rw_speed_init": 595.0707744352588,
+          "power": 6.520029882811038,
+          "efficiency": 0.5203787465776185
+        },
+        {
+          "rw_type": "Honeywell_HR12",
+          "rw_direction": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "max_momentum": 12.0,
+          "rw_speed_init": 556.5906185774438,
+          "power": 5.953282020756437,
+          "efficiency": 0.5770903325189787
+        },
+        {
+          "rw_type": "Honeywell_HR12",
+          "rw_direction": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "max_momentum": 12.0,
+          "rw_speed_init": 749.4283539120779,
+          "power": 6.352140247531877,
+          "efficiency": 0.5555794100571869
+        }
+      ],
+      "mrp_control": {
+        "k": 57.89371517319791,
+        "ki": 0.0021785393666252507,
+        "p": 125.82182273921806,
+        "integral_limit": 0.003409196778696125
+      },
+      "true_anomaly": 288.0,
+      "mrp_attitude_bn": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": 8,
+      "memory_capacity": 500000.0
+    },
+    {
+      "inertia": [
+        137.27752685546875,
+        0.0,
+        0.0,
+        0.0,
+        106.00981903076172,
+        0.0,
+        0.0,
+        0.0,
+        156.07989501953125
+      ],
+      "mass": 80.8569817182151,
+      "center_of_mass": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "orbit": 9,
+      "solar_panel": {
+        "direction": [
+          0.44852333410124856,
+          0.5380760589753647,
+          0.7136532586096974
+        ],
+        "area": 0.40888931149171437,
+        "efficiency": 0.38924905749601846
+      },
+      "sensor": {
+        "enabled": true,
+        "half_field_of_view": 0.35,
+        "power": 3.842330795131877,
+        "type": 1
+      },
+      "battery": {
+        "capacity": 19823.33150888212,
+        "percentage": 0.2327879825093457
+      },
+      "reaction_wheels": [
+        {
+          "rw_type": "Honeywell_HR12",
+          "rw_direction": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "max_momentum": 12.0,
+          "rw_speed_init": 595.0707744352588,
+          "power": 6.520029882811038,
+          "efficiency": 0.5203787465776185
+        },
+        {
+          "rw_type": "Honeywell_HR12",
+          "rw_direction": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "max_momentum": 12.0,
+          "rw_speed_init": 556.5906185774438,
+          "power": 5.953282020756437,
+          "efficiency": 0.5770903325189787
+        },
+        {
+          "rw_type": "Honeywell_HR12",
+          "rw_direction": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "max_momentum": 12.0,
+          "rw_speed_init": 749.4283539120779,
+          "power": 6.352140247531877,
+          "efficiency": 0.5555794100571869
+        }
+      ],
+      "mrp_control": {
+        "k": 57.89371517319791,
+        "ki": 0.0021785393666252507,
+        "p": 125.82182273921806,
+        "integral_limit": 0.003409196778696125
+      },
+      "true_anomaly": 324.0,
+      "mrp_attitude_bn": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": 9,
+      "memory_capacity": 500000.0
+    }
+  ]
+}

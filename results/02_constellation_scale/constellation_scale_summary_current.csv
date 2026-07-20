@@ -1,0 +1,11 @@
+task_count,num_satellites,full_generation_s,eagi_generation_s,full_geometry_checks,eagi_geometry_checks,full_candidates,eagi_candidates,eagi_candidate_recall,eagi_task_recall,source_json
+5000,10,115.73,8.62,9786430,302691,9901,9861,0.996,0.997,outputs/2026.7.4/dggs_constellation_scale/refined_recall_10sat_5000task_realistic_step300_no_neighbor.json
+5000,30,348.43,26.14,29359290,906615,25224,25072,0.994,0.998,outputs/2026.7.5/dggs_final_line_charts/constellation_scale_missing/final_constscale_eagi_30sat_5000task_step300_refine60.json
+5000,50,578.81,44.15,48932150,1511999,41803,41493,0.993,0.999,outputs/2026.7.4/dggs_constellation_scale/refined_recall_50sat_5000task_realistic_step300_no_neighbor.json
+5000,70,809.97,63.01,68505010,2114922,58613,58200,0.993,0.999,outputs/2026.7.5/dggs_final_line_charts/constellation_scale_missing/final_constscale_eagi_70sat_5000task_step300_refine60.json
+5000,100,1160.98,90.77,97864300,3023836,83727,83156,0.993,0.999,outputs/2026.7.4/dggs_constellation_scale/refined_recall_100sat_5000task_realistic_step300_no_neighbor.json
+10000,10,245.27,12.62,20790750,642432,17778,17655,0.993,0.995,outputs/2026.7.4/dggs_constellation_scale_10000/refined_recall_10sat_10000task_balanced_realistic_step300_no_neighbor.json
+10000,30,734.9,38.27,62372250,1918813,52838,52436,0.992,0.997,outputs/2026.7.5/dggs_final_line_charts/constellation_scale_rerun_10000/final_constscale_eagi_30sat_10000task_step300_refine60.json
+10000,50,1222.65,64.37,103953750,3200942,88027,87378,0.993,0.999,outputs/2026.7.5/dggs_final_line_charts/constellation_scale_rerun_10000/final_constscale_eagi_50sat_10000task_step300_refine60.json
+10000,70,1716.59,89.39,145535250,4474421,122953,122080,0.993,0.998,outputs/2026.7.5/dggs_final_line_charts/constellation_scale_rerun_10000_70_retry/final_constscale_eagi_70sat_10000task_step300_refine60.json
+10000,100,2448.42,130.09,207907500,6396241,176062,174801,0.993,0.999,outputs/2026.7.4/dggs_constellation_scale_10000/refined_recall_100sat_10000task_balanced_realistic_step300_no_neighbor.json

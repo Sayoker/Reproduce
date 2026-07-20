@@ -1,0 +1,7 @@
+experiment,target_count,coverage_threshold,traditional_generation_s,eagi_refined_generation_s,speedup_refined_vs_traditional,traditional_area_point_checks,eagi_area_point_checks,traditional_candidates,eagi_candidates,candidate_recall,temporal_candidate_recall,task_recall
+main_300_radius1p5_threshold0p1,300,0.1,24.03,8.85,2.66,2010420,370090,208,922,0.986,1.0,1.0
+scale_1000_radius1p5_threshold0p1,1000,0.1,80.17,19.49,4.06,6714490,1248616,663,3146,0.982,0.992,0.998
+radius_300_radius0p5_threshold0p1,300,0.1,23.99,8.68,2.7,2010420,351458,150,687,0.98,0.993,1.0
+radius_300_radius3p0_threshold0p1,300,0.1,23.94,9.38,2.5,2010420,409224,281,1296,0.986,0.996,1.0
+threshold_300_radius1p5_threshold0p25,300,0.25,24.13,8.6,2.75,2010420,342142,160,725,0.981,0.994,1.0
+threshold_300_radius1p5_threshold0p5,300,0.5,24.04,8.11,2.9,2010420,308244,121,565,0.983,1.0,1.0
